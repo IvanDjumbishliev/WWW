@@ -4,17 +4,55 @@ import { pressure, PressureError } from '../../../../lib/pressure';
 
 export const dynamic = 'force-dynamic';
 
+const headers = {
+  'Content-Type': 'text/event-stream',
+  'Cache-Control': 'no-cache, no-transform',
+  'X-Accel-Buffering': 'no',
+};
+
 export async function GET(request: Request) {
   const code = new URL(request.url).searchParams.get('code') ?? '';
   if (!/^[A-Z2-9]{6}$/.test(code)) return new Response('Invalid room code.', { status: 400 });
-  const player = await readPlayerId();
-  if (!player) return new Response('Join this room first.', { status: 403 });
+  let player;
+  try {
+    player = await readPlayerId();
+  } catch (error) {
+    logError('pressure.session_failed', error);
+    return Response.json({ error: 'Pressure Party is temporarily unavailable.' }, { status: 503 });
+  }
+  if (!player) return new Response('event: unavailable\ndata: Session expired\n\n', { headers });
+
   const encoder = new TextEncoder();
   let interval: ReturnType<typeof setInterval> | undefined;
   let closed = false;
-  function stop() { closed = true; clearInterval(interval); }
+  function stop() {
+    closed = true;
+    clearInterval(interval);
+  }
   const stream = new ReadableStream({
     start(controller) {
+      function safeClose() {
+        if (closed) return;
+        stop();
+        try {
+          controller.close();
+        } catch {
+          // The reader may already have canceled the stream.
+        }
+      }
+      function safeEnqueue(chunk: string) {
+        if (closed || request.signal.aborted) return;
+        try {
+          controller.enqueue(encoder.encode(chunk));
+        } catch {
+          stop();
+        }
+      }
+      if (request.signal.aborted) {
+        safeClose();
+        return;
+      }
+      request.signal.addEventListener('abort', safeClose, { once: true });
       let loading = false;
       let previous = '';
       let lastSent = 0;
@@ -23,33 +61,29 @@ export async function GET(request: Request) {
         loading = true;
         try {
           const state = JSON.stringify(await pressure(player, { action: 'heartbeat', code }));
-          if (!closed && state !== previous) {
-            controller.enqueue(encoder.encode(`data: ${state}\n\n`));
+          if (state !== previous) {
+            safeEnqueue(`data: ${state}\n\n`);
             previous = state;
             lastSent = Date.now();
-          } else if (!closed && Date.now() - lastSent >= 15_000) {
-            controller.enqueue(encoder.encode(': heartbeat\n\n'));
+          } else if (Date.now() - lastSent >= 15_000) {
+            safeEnqueue(': heartbeat\n\n');
             lastSent = Date.now();
           }
         } catch (error) {
-          if (!closed) {
-            stop();
-            if (error instanceof PressureError && [403, 404].includes(error.status)) {
-              controller.enqueue(encoder.encode('event: unavailable\ndata: Room unavailable\n\n'));
-            } else {
-              logError('pressure.stream_interrupted', error);
-            }
-            controller.close();
+          if (closed) return;
+          if (error instanceof PressureError && [403, 404].includes(error.status)) {
+            safeEnqueue('event: unavailable\ndata: Room unavailable\n\n');
+          } else {
+            logError('pressure.stream_interrupted', error);
           }
+          safeClose();
         } finally { loading = false; }
       };
-      interval = setInterval(() => void update(), 750);
-      void update();
-      request.signal.addEventListener('abort', stop, { once: true });
+      const poll = () => { void update().catch(safeClose); };
+      interval = setInterval(poll, 750);
+      poll();
     },
     cancel: stop,
   });
-  return new Response(stream, {
-    headers: { 'Content-Type': 'text/event-stream', 'Cache-Control': 'no-cache, no-transform', 'X-Accel-Buffering': 'no' },
-  });
+  return new Response(stream, { headers });
 }

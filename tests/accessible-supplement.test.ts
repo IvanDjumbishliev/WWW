@@ -22,7 +22,7 @@ describe('accessible question supplement', () => {
     }
   });
 
-  it('gives every answer an explicit rarity rationale and exactly one Uncharted award', () => {
+  it('gives every answer an explicit rarity rationale and exactly one Overdrive 100-point award', () => {
     for (const question of questions) {
       const editorial = rarityByQuestion[question.id];
       expect(Object.keys(editorial), question.id).toHaveLength(question.answers.length);

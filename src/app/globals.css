@@ -29,8 +29,9 @@
   --specular-top: inset 0 1px 0 rgba(255, 255, 255, 0.07);
 
   --text-primary: #f4f7fb;
-  --text-secondary: #9da9bd;
-  --text-muted: #6c788e;
+  --text-secondary: #b4c0d3;
+  --text-dim: #94a3b8;
+  --text-muted: var(--text-dim);
 
   --accent-amber: #ff7a1a;
   --accent-gold: #f7c948;
@@ -298,6 +299,61 @@
       0 22px 54px -22px rgba(255, 59, 92, 0.42),
       0 0 36px -12px rgba(255, 122, 26, 0.26);
   }
+
+  .wrap-safe {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+}
+
+@keyframes rejectShakeA {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  18% {
+    transform: translateX(-10px);
+  }
+  36% {
+    transform: translateX(9px);
+  }
+  54% {
+    transform: translateX(-6px);
+  }
+  72% {
+    transform: translateX(5px);
+  }
+  88% {
+    transform: translateX(-2px);
+  }
+}
+
+@keyframes rejectShakeB {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  18% {
+    transform: translateX(-10px);
+  }
+  36% {
+    transform: translateX(9px);
+  }
+  54% {
+    transform: translateX(-6px);
+  }
+  72% {
+    transform: translateX(5px);
+  }
+  88% {
+    transform: translateX(-2px);
+  }
+}
+
+.answer-shake-a {
+  animation: rejectShakeA 360ms ease-out;
+}
+
+.answer-shake-b {
+  animation: rejectShakeB 360ms ease-out;
 }
 
 @keyframes pulseLive {

@@ -188,9 +188,7 @@ export function playCue(event: SoundCue, settings: AudioSettings): void {
   if (settings.muted || settings.master <= 0 || settings.effects <= 0) return;
   const audio = ensureContext();
   if (!audio || !masterBus) return;
-  if (audio.state === 'suspended') {
-    void audio.resume().catch(() => undefined);
-  }
+  if (audio.state !== 'running') return;
   applyAudio(settings);
 
   switch (event) {

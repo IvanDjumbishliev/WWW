@@ -1,9 +1,9 @@
 import { z } from 'zod';
 import { sameSite } from '../../../lib/auth';
 import { AVATAR_IDS } from '../../../lib/avatars';
-import { allowAttempt } from '../../../lib/rate-limit';
+import { allowAttempt, requestAddress } from '../../../lib/rate-limit';
 import { logError } from '../../../lib/logging';
-import { playerId } from '../../../lib/player';
+import { playerId, readPlayerId } from '../../../lib/player';
 import { pressure, PressureError } from '../../../lib/pressure';
 
 const code = z.string().trim().toUpperCase().regex(/^[A-Z2-9]{6}$/);
@@ -22,7 +22,12 @@ export async function POST(request: Request) {
   const result = command.safeParse(await request.json().catch(() => null));
   if (!result.success) return Response.json({ error: 'Check your room code, display name, or avatar.' }, { status: 400 });
   try {
-    const player = await playerId();
+    const entering = result.data.action === 'create' || result.data.action === 'join';
+    if (entering && !await allowAttempt('pressure-room:' + requestAddress(request.headers), 30)) {
+      return Response.json({ error: 'Too many room requests. Wait a moment.' }, { status: 429 });
+    }
+    const player = entering ? await playerId() : await readPlayerId();
+    if (!player) return Response.json({ error: 'Join this room first.' }, { status: 403 });
     if (result.data.action === 'answer' && !await allowAttempt('pressure:' + player, 60)) {
       return Response.json({ error: 'Too many answers submitted. Try again shortly.' }, { status: 429 });
     }

@@ -52,6 +52,7 @@ export interface PlayerView {
 
 export interface RoomView {
   code: string;
+  revision: number;
   phase: 'lobby' | 'match' | 'finished';
   host: boolean;
   players: PlayerView[];
@@ -85,6 +86,7 @@ type Participant = {
 };
 
 type State = {
+  revision: number;
   phase: RoomView['phase'];
   host: string;
   players: Participant[];
@@ -109,6 +111,7 @@ function readState(raw: unknown): State {
   const state = raw as Omit<State, 'players'> & { players: StoredPlayer[] };
   return {
     ...state,
+    revision: state.revision ?? 0,
     players: state.players.map(({ character, ...entry }) => ({
       ...entry, avatar: resolveAvatar(entry.avatar ?? character),
     })),
@@ -125,9 +128,9 @@ function participant(id: string, name: string, seen: number, avatar: AvatarId): 
   return { id, name, avatar, ready: false, lives: 3, meter: 0, seen };
 }
 
-function lobby(host: string, players: Participant[], seq = 0): State {
+function lobby(host: string, players: Participant[], revision = 1, seq = 0): State {
   return {
-    phase: 'lobby', host, players, seq,
+    phase: 'lobby', host, players, revision, seq,
     holder: null, deadline: null, version: null, winner: null,
     prompt: '', category: '', answerCount: 0, used: [], event: '',
     passCount: 0, matchPasses: 0, lastAction: null,
@@ -171,6 +174,7 @@ function nextHolder(state: State) {
 function view(code: string, state: State, player: string, now: number): RoomView {
   return {
     code,
+    revision: state.revision,
     phase: state.phase,
     host: state.players.length > 0 && state.host === player,
     players: state.players.map(({ name, id, ready, lives, meter, seen, avatar }, index) => ({
@@ -234,8 +238,13 @@ async function step(tx: Prisma.TransactionClient, code: string, state: State, no
     if (connected) state.host = connected.id;
   }
   if (state.phase !== 'match' || state.deadline === null || now < state.deadline) return;
-  const holder = state.players.find(({ id }) => id === state.holder)!;
-  holder.lives--;
+  const holder = state.players.find(({ id }) => id === state.holder);
+  if (!holder) {
+    const remaining = state.players.filter(({ lives }) => lives > 0);
+    await finishMatch(tx, code, state, remaining[0]);
+    return;
+  }
+  holder.lives = Math.max(0, holder.lives - 1);
   state.event = `${holder.name} lost a life to the pressure.`;
   const remaining = state.players.filter(({ lives }) => lives > 0);
   if (remaining.length <= 1) {
@@ -274,7 +283,7 @@ export async function pressure(player: string, command: Command): Promise<RoomVi
     const now = Date.now();
     if (!row || row.expiresAt.getTime() <= now) throw new PressureError('Room expired or unavailable.', 404);
     let state = readState(row.state);
-    const before = JSON.stringify(row.state);
+    const before = JSON.stringify(state);
     let member = state.players.find(({ id }) => id === player);
     if (command.action === 'join') {
       if (!member && (state.phase !== 'lobby' || state.players.length >= 12)) {
@@ -312,7 +321,7 @@ export async function pressure(player: string, command: Command): Promise<RoomVi
     }
     if (command.action === 'rematch' && state.phase === 'finished' && state.host === player) {
       const players = state.players.map(({ id, name, seen, avatar }) => participant(id, name, seen, avatar));
-      state = lobby(state.host, players, state.seq);
+      state = lobby(state.host, players, state.revision, state.seq);
     }
     if (command.action === 'answer') {
       if (state.phase !== 'match' || state.holder !== player || !state.version || state.turn !== command.turn) {
@@ -350,17 +359,20 @@ export async function pressure(player: string, command: Command): Promise<RoomVi
         }
       }
     }
-    if (command.action === 'leave' && state.phase !== 'match') {
+    if (command.action === 'leave' && state.phase === 'match') {
+      failure = 'Cannot leave while a match is in progress.';
+    } else if (command.action === 'leave') {
       state.players = state.players.filter(({ id }) => id !== player);
       if (!state.players.length) {
         await tx.pressureRoom.delete({ where: { code } });
-        return { data: view(code, lobby(player, []), player, now), failure };
+        return { data: view(code, lobby(player, [], state.revision + 1), player, now), failure };
       }
       if (state.host === player) {
         state.host = (state.players.find(({ seen }) => now - seen < ACTIVE_WINDOW) ?? state.players[0]).id;
       }
     }
     if (JSON.stringify(state) !== before) {
+      state.revision = (state.revision ?? 0) + 1;
       await tx.pressureRoom.update({
         where: { code },
         data: { state: { ...state }, expiresAt: new Date(now + ROOM_DURATION) },

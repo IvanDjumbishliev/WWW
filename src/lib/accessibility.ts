@@ -46,7 +46,7 @@ const SPECIALIST_IDS = new Set([
   'lucas', 'harshad', 'square-free',
   'dex-gen-4', 'dex-gen-5', 'dex-gen-6', 'dex-gen-7', 'dex-gen-8', 'dex-gen-9',
   'dex-gen-1', 'dex-gen-2', 'dex-gen-3', 'dex-legendary', 'dex-mythical',
-  // Narrow academic, franchise, and reference-list pools stay available in Expeditions.
+  // The question catalog includes narrow academic, franchise, and reference-list pools.
   'broad-element-pre-1800', 'broad-human-bone', 'broad-si-unit', 'broad-geological-time',
   'broad-vitamin-mineral', 'broad-cat-breed', 'broad-akc-working-dog',
   'broad-pokemon-starts-m', 'broad-pokemon-starts-s', 'broad-mario-kart-8-racer',

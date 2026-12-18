@@ -5,7 +5,7 @@ const GUEST = 'pressure-party-guest';
 
 async function existingGuest() {
   const id = (await cookies()).get(GUEST)?.value;
-  if (!id || !/^[0-9a-f-]{36}$/i.test(id)) return null;
+  if (!id || !/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(id)) return null;
   const player = await db.player.findUnique({ where: { id }, select: { id: true } });
   return player ? player.id : null;
 }

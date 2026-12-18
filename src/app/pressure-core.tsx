@@ -242,11 +242,15 @@ export function PressureCore({
                   scale: isAlert ? [0.95, 1.08, 0.95] : [0.96, 1.04, 0.96],
                 }
           }
-          transition={{
-            duration: isAlert ? 1.15 : Math.max(1.4, 3.2 - heat * 1.6),
-            repeat: Infinity,
-            ease: 'easeInOut',
-          }}
+          transition={
+            reducedMotion
+              ? { duration: 0 }
+              : {
+                  duration: isAlert ? 1.15 : Math.max(1.4, 3.2 - heat * 1.6),
+                  repeat: Infinity,
+                  ease: 'easeInOut',
+                }
+          }
           style={{
             background: `radial-gradient(circle, ${coreAccent}66 0%, ${secondaryAccent}22 52%, transparent 74%)`,
           }}
@@ -258,8 +262,8 @@ export function PressureCore({
             <motion.div
               key={`shockwave-${lastAction.seq}`}
               aria-hidden="true"
-              initial={reducedMotion ? { opacity: 0.4, scale: 0.96 } : { opacity: 0.95, scale: 0.68 }}
-              animate={reducedMotion ? { opacity: 0, scale: 1 } : { opacity: 0, scale: isBlast ? 1.24 : 1.18 }}
+              initial={reducedMotion ? { opacity: 0.45 } : { opacity: 0.95, scale: 0.68 }}
+              animate={reducedMotion ? { opacity: 0 } : { opacity: 0, scale: isBlast ? 1.24 : 1.18 }}
               transition={{ duration: isBlast ? 0.72 : 0.85, ease: 'easeOut' }}
               className="pointer-events-none absolute inset-2 rounded-full"
               style={{
@@ -340,7 +344,7 @@ export function PressureCore({
 
           {/* Rotating Outer Segmented Containment Ring */}
           <motion.g
-            style={{ originX: '130px', originY: '130px' }}
+            style={{ transformBox: 'view-box', transformOrigin: '130px 130px' }}
             animate={reducedMotion ? undefined : { rotate: 360 }}
             transition={{ duration: outerDuration, repeat: Infinity, ease: 'linear' }}
           >
@@ -383,7 +387,7 @@ export function PressureCore({
           {/* Counter-Rotating Inner Kinetic Ring (Entry / Match / Finished) */}
           {!isLobby && (
             <motion.g
-              style={{ originX: '130px', originY: '130px' }}
+              style={{ transformBox: 'view-box', transformOrigin: '130px 130px' }}
               animate={reducedMotion ? undefined : { rotate: -360 }}
               transition={{ duration: innerDuration, repeat: Infinity, ease: 'linear' }}
             >
@@ -403,7 +407,7 @@ export function PressureCore({
           {/* Victory Golden Crown Halo Spikes */}
           {isFinished && (
             <motion.g
-              style={{ originX: '130px', originY: '130px' }}
+              style={{ transformBox: 'view-box', transformOrigin: '130px 130px' }}
               animate={reducedMotion ? undefined : { rotate: 360 }}
               transition={{ duration: 30, repeat: Infinity, ease: 'linear' }}
             >
@@ -454,7 +458,7 @@ export function PressureCore({
               <span className="micro-label text-[#9da9bd]">CHAMBER</span>
               <span className="telemetry-num mt-1 text-3xl font-bold tracking-tight text-white">
                 {readyCount}
-                <span className="text-[#6c788e]"> / </span>
+                <span className="text-[var(--text-dim)]"> / </span>
                 {totalPlayers}
               </span>
               <span

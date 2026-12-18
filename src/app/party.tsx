@@ -8,7 +8,7 @@ import {
   type FormEvent,
   type KeyboardEvent,
 } from 'react';
-import { motion, useReducedMotion } from 'motion/react';
+import { useReducedMotion } from 'motion/react';
 import {
   AVATARS,
   DEFAULT_AVATAR,
@@ -30,8 +30,45 @@ import { PressureCore } from './pressure-core';
 const ROOM_STORAGE_KEY = 'pressure-party-room';
 const AVATAR_STORAGE_KEY = 'pressure-party-avatar';
 const MUTED_STORAGE_KEY = 'pressure-party-muted';
+const ROOM_CODE_PATTERN = /^[A-Z2-9]{6}$/;
 const MAX_LIVES = 5;
 const REWARD_MAX = 180;
+
+function readStorage(storage: 'local' | 'session', key: string): string | null {
+  try {
+    return (storage === 'local' ? window.localStorage : window.sessionStorage).getItem(key);
+  } catch {
+    return null;
+  }
+}
+
+function writeStorage(storage: 'local' | 'session', key: string, value: string): void {
+  try {
+    (storage === 'local' ? window.localStorage : window.sessionStorage).setItem(key, value);
+  } catch {
+    // Ignore storage write errors in restricted browsing modes.
+  }
+}
+
+function removeStorage(storage: 'local' | 'session', key: string): void {
+  try {
+    (storage === 'local' ? window.localStorage : window.sessionStorage).removeItem(key);
+  } catch {
+    // Ignore storage removal errors in restricted browsing modes.
+  }
+}
+
+function clearRoomQueryParam(): void {
+  try {
+    const url = new URL(window.location.href);
+    if (url.searchParams.has('room')) {
+      url.searchParams.delete('room');
+      window.history.replaceState({}, '', `${url.pathname}${url.search}${url.hash}`);
+    }
+  } catch {
+    // Ignore history API errors in restricted browsing modes.
+  }
+}
 
 const AVATAR_LOOKUP = Object.fromEntries(AVATARS.map((item) => [item.id, item])) as Record<
   AvatarId,
@@ -178,14 +215,36 @@ function EmblemRadioPicker({
   const buttonRefs = useRef<Array<HTMLButtonElement | null>>([]);
   const activeMeta = AVATAR_LOOKUP[value];
 
+  const getRenderedColumns = (): number => {
+    const buttons = buttonRefs.current.filter((el): el is HTMLButtonElement => el !== null);
+    if (buttons.length < 2) return 1;
+    const firstTop = buttons[0].getBoundingClientRect().top;
+    let firstRowCount = 0;
+    for (const button of buttons) {
+      if (Math.abs(button.getBoundingClientRect().top - firstTop) <= 4) {
+        firstRowCount += 1;
+      } else {
+        break;
+      }
+    }
+    if (firstRowCount >= buttons.length) {
+      // Single-row layout (e.g. 1x8 desktop compact picker): wrap vertically via -1/+1.
+      return 1;
+    }
+    return Math.max(1, firstRowCount);
+  };
+
   const handleKeyDown = (event: KeyboardEvent<HTMLButtonElement>, index: number) => {
-    const cols = compact ? 8 : 4;
     let nextIndex = index;
     if (event.key === 'ArrowRight') nextIndex = (index + 1) % AVATARS.length;
     else if (event.key === 'ArrowLeft') nextIndex = (index - 1 + AVATARS.length) % AVATARS.length;
-    else if (event.key === 'ArrowDown') nextIndex = (index + cols) % AVATARS.length;
-    else if (event.key === 'ArrowUp') nextIndex = (index - cols + AVATARS.length) % AVATARS.length;
-    else return;
+    else if (event.key === 'ArrowDown') {
+      const cols = getRenderedColumns();
+      nextIndex = (index + cols) % AVATARS.length;
+    } else if (event.key === 'ArrowUp') {
+      const cols = getRenderedColumns();
+      nextIndex = (index - cols + AVATARS.length) % AVATARS.length;
+    } else return;
 
     event.preventDefault();
     const nextAvatar = AVATARS[nextIndex];
@@ -335,7 +394,7 @@ function OverdriveMeter({ meter, lives }: { meter: number; lives: number }) {
         </div>
         <span className="telemetry-num text-xs font-bold text-white">
           {clamped}
-          <span className="text-[#6c788e]"> / {REWARD_MAX}</span>
+          <span className="text-[var(--text-dim)]"> / {REWARD_MAX}</span>
         </span>
       </div>
 
@@ -377,7 +436,7 @@ function OverdriveMeter({ meter, lives }: { meter: number; lives: number }) {
         })}
       </div>
 
-      <p className="mt-2 text-xs text-[#6c788e]">
+      <p className="mt-2 text-xs text-[var(--text-dim)]">
         Max 5 lives · 60+ pt rare answers charge +1 life
       </p>
     </div>
@@ -394,11 +453,40 @@ function findNextUpId(players: PlayerView[]): number | null {
   return null;
 }
 
+function rankStandings(players: PlayerView[]): Array<{ player: PlayerView; rankLabel: string }> {
+  const sorted = [...players].sort((a, b) => {
+    if (a.winner !== b.winner) return a.winner ? -1 : 1;
+    if (a.lives !== b.lives) return b.lives - a.lives;
+    return a.id - b.id;
+  });
+
+  const placementNumbers: number[] = [];
+  for (let i = 0; i < sorted.length; i++) {
+    const current = sorted[i];
+    const prev = sorted[i - 1];
+    if (i > 0 && current.winner === prev.winner && current.lives === prev.lives) {
+      placementNumbers.push(placementNumbers[i - 1]);
+    } else {
+      placementNumbers.push(i + 1);
+    }
+  }
+
+  return sorted.map((player, index) => {
+    const place = placementNumbers[index];
+    const isTied = placementNumbers.filter((entry) => entry === place).length > 1;
+    if (player.winner) {
+      return { player, rankLabel: '#1' };
+    }
+    return { player, rankLabel: isTied ? `T#${place}` : `#${place}` };
+  });
+}
+
 export function Party() {
   const reducedMotion = useReducedMotion() ?? false;
 
   const [audio, setAudio] = useState<AudioSettings>(defaultAudio);
   const [avatar, setAvatar] = useState<AvatarId>(DEFAULT_AVATAR);
+  const [pendingAvatar, setPendingAvatar] = useState<AvatarId | null>(null);
   const [name, setName] = useState('');
   const [code, setCode] = useState('');
   const [invitedCode, setInvitedCode] = useState(false);
@@ -414,10 +502,18 @@ export function Party() {
   const [connected, setConnected] = useState(false);
 
   const sendingRef = useRef(false);
+  const avatarSendingRef = useRef(false);
+  const desiredAvatarRef = useRef<AvatarId | null>(null);
+  const sessionEpochRef = useRef(0);
+  const latestCodeRef = useRef('');
+  const latestRevisionRef = useRef(-1);
+  const activePhaseRef = useRef<RoomView['phase'] | undefined>(undefined);
+  const activeTurnRef = useRef<string | undefined>(undefined);
+  const activeYourTurnRef = useRef(false);
   const answerInputRef = useRef<HTMLInputElement | null>(null);
   const audioRef = useRef<AudioSettings>(audio);
   const prevRoomRef = useRef<RoomView | undefined>(undefined);
-  const lastSeqRef = useRef<number | null>(null);
+  const lastSeenSeqRef = useRef(-1);
   const copyTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const lifeTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const turnTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -427,25 +523,29 @@ export function Party() {
     applyAudio(audio);
   }, [audio]);
 
-  // Restore saved avatar, mute preference, URL invite code, or active session room.
+  // Restore saved avatar, mute preference, active session room, or URL invite code.
   useEffect(() => {
-    const savedAvatar = localStorage.getItem(AVATAR_STORAGE_KEY);
-    const savedMuted = localStorage.getItem(MUTED_STORAGE_KEY);
-    const invited = new URLSearchParams(window.location.search).get('room')?.trim().toUpperCase() ?? '';
-    const savedRoom = sessionStorage.getItem(ROOM_STORAGE_KEY)?.trim().toUpperCase() ?? '';
+    const savedAvatar = readStorage('local', AVATAR_STORAGE_KEY);
+    const savedMuted = readStorage('local', MUTED_STORAGE_KEY);
+    const rawInvited =
+      new URLSearchParams(window.location.search).get('room')?.trim().toUpperCase() ?? '';
+    const invited = ROOM_CODE_PATTERN.test(rawInvited) ? rawInvited : '';
+    const rawSavedRoom = readStorage('session', ROOM_STORAGE_KEY)?.trim().toUpperCase() ?? '';
+    const savedRoom = ROOM_CODE_PATTERN.test(rawSavedRoom) ? rawSavedRoom : '';
 
     queueMicrotask(() => {
       if (isAvatarId(savedAvatar)) setAvatar(savedAvatar);
       if (savedMuted === 'true') {
         setAudio((current) => ({ ...current, muted: true }));
       }
-      if (/^[A-Z2-9]{6}$/.test(invited)) {
-        setCode(invited);
-        setInvitedCode(true);
+      if (savedRoom && (!invited || savedRoom === invited)) {
+        setWatch(savedRoom);
+        if (invited) clearRoomQueryParam();
         return;
       }
-      if (/^[A-Z2-9]{6}$/.test(savedRoom)) {
-        setWatch(savedRoom);
+      if (invited) {
+        setCode(invited);
+        setInvitedCode(true);
       }
     });
   }, []);
@@ -459,30 +559,76 @@ export function Party() {
     };
   }, []);
 
+  const clearRoomSession = useCallback((message = '') => {
+    sessionEpochRef.current += 1;
+    sendingRef.current = false;
+    avatarSendingRef.current = false;
+    latestCodeRef.current = '';
+    latestRevisionRef.current = -1;
+    lastSeenSeqRef.current = -1;
+    activePhaseRef.current = undefined;
+    activeTurnRef.current = undefined;
+    activeYourTurnRef.current = false;
+    desiredAvatarRef.current = null;
+    removeStorage('session', ROOM_STORAGE_KEY);
+    setPending(false);
+    setPendingAvatar(null);
+    setConnected(false);
+    setWatch('');
+    setRoom(undefined);
+    setInvitedCode(false);
+    setAnswer('');
+    setAnswerError('');
+    setRejectShake(0);
+    setError(message);
+  }, []);
+
   const ingestRoom = useCallback((nextRoom: RoomView) => {
-    setRoom((previous) => {
-      if (previous && (previous.turn !== nextRoom.turn || previous.phase !== nextRoom.phase)) {
+    const isSameCode = latestCodeRef.current === nextRoom.code;
+    if (isSameCode) {
+      if (typeof nextRoom.revision === 'number' && nextRoom.revision < latestRevisionRef.current) {
+        return;
+      }
+      if (activeTurnRef.current !== nextRoom.turn || activePhaseRef.current !== nextRoom.phase) {
         setAnswer('');
         setAnswerError('');
+        setRejectShake(0);
       }
-      return nextRoom;
-    });
+    } else {
+      latestCodeRef.current = nextRoom.code;
+      latestRevisionRef.current = -1;
+      setAnswer('');
+      setAnswerError('');
+      setRejectShake(0);
+    }
+
+    if (typeof nextRoom.revision === 'number') {
+      latestRevisionRef.current = nextRoom.revision;
+    }
+    activePhaseRef.current = nextRoom.phase;
+    activeTurnRef.current = nextRoom.turn;
+    activeYourTurnRef.current = nextRoom.phase === 'match' && nextRoom.yourTurn;
+
+    setRoom(nextRoom);
+
     const self = nextRoom.players.find((player) => player.you);
-    if (self) {
+    if (self && !avatarSendingRef.current) {
       setAvatar(self.avatar);
-      try {
-        localStorage.setItem(AVATAR_STORAGE_KEY, self.avatar);
-      } catch {
-        // Ignore storage write errors in restricted browsing modes.
-      }
+      writeStorage('local', AVATAR_STORAGE_KEY, self.avatar);
     }
   }, []);
 
   // Live SSE room subscription.
   useEffect(() => {
     if (!watch) return;
+    const epoch = sessionEpochRef.current;
     const stream = new EventSource(`/api/pressure/stream?code=${encodeURIComponent(watch)}`);
+    stream.onopen = () => {
+      if (epoch !== sessionEpochRef.current) return;
+      setConnected(true);
+    };
     stream.onmessage = (event) => {
+      if (epoch !== sessionEpochRef.current) return;
       setConnected(true);
       try {
         const nextRoom = JSON.parse(event.data) as RoomView;
@@ -491,17 +637,25 @@ export function Party() {
         // Ignore malformed frame.
       }
     };
-    stream.onerror = () => setConnected(false);
-    stream.addEventListener('unavailable', () => {
-      sessionStorage.removeItem(ROOM_STORAGE_KEY);
-      stream.close();
+    stream.onerror = () => {
+      if (epoch !== sessionEpochRef.current) return;
       setConnected(false);
-      setWatch('');
-      setRoom(undefined);
-      setError('That chamber has expired or is no longer available.');
+      const closedState =
+        typeof EventSource !== 'undefined' && typeof EventSource.CLOSED === 'number'
+          ? EventSource.CLOSED
+          : 2;
+      if (stream.readyState === closedState) {
+        stream.close();
+        clearRoomSession('Connection to the chamber was closed. Rejoin or create a new chamber.');
+      }
+    };
+    stream.addEventListener('unavailable', () => {
+      if (epoch !== sessionEpochRef.current) return;
+      stream.close();
+      clearRoomSession('That chamber has expired or is no longer available.');
     });
     return () => stream.close();
-  }, [watch, ingestRoom]);
+  }, [watch, ingestRoom, clearRoomSession]);
 
   // Procedural audio choreography synced to server telemetry & turn transitions.
   useEffect(() => {
@@ -514,9 +668,9 @@ export function Party() {
 
       if (!isSameRoom) {
         // Initialize sequence baseline on first room snapshot so stale history does not fire.
-        lastSeqRef.current = action?.seq ?? null;
-      } else if (action && action.seq !== lastSeqRef.current) {
-        lastSeqRef.current = action.seq;
+        lastSeenSeqRef.current = action?.seq ?? 0;
+      } else if (action && action.seq > lastSeenSeqRef.current) {
+        lastSeenSeqRef.current = Math.max(lastSeenSeqRef.current, action.seq);
         if (action.type === 'start') {
           playCue('start', settings);
         } else if (action.type === 'pass') {
@@ -547,7 +701,7 @@ export function Party() {
         }, delay);
       }
     } else {
-      lastSeqRef.current = null;
+      lastSeenSeqRef.current = -1;
     }
 
     prevRoomRef.current = room;
@@ -568,22 +722,15 @@ export function Party() {
     setAudio((current) => {
       const next = { ...current, muted: !current.muted };
       prepareAudio(next);
-      try {
-        localStorage.setItem(MUTED_STORAGE_KEY, String(next.muted));
-      } catch {
-        // Ignore storage errors.
-      }
+      writeStorage('local', MUTED_STORAGE_KEY, String(next.muted));
       return next;
     });
   };
 
   const selectAvatarLocally = (next: AvatarId) => {
+    prepareAudio(audioRef.current);
     setAvatar(next);
-    try {
-      localStorage.setItem(AVATAR_STORAGE_KEY, next);
-    } catch {
-      // Ignore storage errors.
-    }
+    writeStorage('local', AVATAR_STORAGE_KEY, next);
   };
 
   const showCopyFeedback = (kind: 'link' | 'code', message: string) => {
@@ -613,6 +760,8 @@ export function Party() {
   const dispatchCommand = async (command: Command) => {
     if (sendingRef.current) return;
     sendingRef.current = true;
+    const requestEpoch = sessionEpochRef.current;
+    const submittedTurn = command.action === 'answer' ? command.turn : undefined;
     prepareAudio(audioRef.current);
     setPending(true);
     if (command.action === 'answer') setAnswerError('');
@@ -625,42 +774,110 @@ export function Party() {
         body: JSON.stringify(command),
       });
       const payload = (await response.json().catch(() => ({}))) as RoomView & { error?: string };
+      if (requestEpoch !== sessionEpochRef.current) return;
       if (!response.ok) {
         throw new Error(payload.error || 'Unable to complete action.');
       }
-      setConnected(true);
       if (command.action === 'leave') {
-        sessionStorage.removeItem(ROOM_STORAGE_KEY);
-        setWatch('');
-        setRoom(undefined);
-        setInvitedCode(false);
-        setError('');
-        setAnswerError('');
+        const stillInRoom =
+          Array.isArray(payload.players) && payload.players.some((player) => player.you);
+        if (!stillInRoom) {
+          clearRoomSession('');
+          return;
+        }
+        ingestRoom(payload);
+        setWatch(payload.code);
+        writeStorage('session', ROOM_STORAGE_KEY, payload.code);
+        setError('Cannot leave while a match is in progress.');
         return;
       }
       ingestRoom(payload);
       setWatch(payload.code);
-      sessionStorage.setItem(ROOM_STORAGE_KEY, payload.code);
-      if (command.action === 'answer') {
+      writeStorage('session', ROOM_STORAGE_KEY, payload.code);
+      if (command.action === 'create' || command.action === 'join') {
+        clearRoomQueryParam();
+        setInvitedCode(false);
+      }
+      if (
+        command.action === 'answer' &&
+        (activeTurnRef.current === submittedTurn || activeTurnRef.current === payload.turn)
+      ) {
         setAnswer('');
         setAnswerError('');
+        setRejectShake(0);
       }
     } catch (reason) {
+      if (requestEpoch !== sessionEpochRef.current) return;
       const message = reason instanceof Error ? reason.message : 'Connection lost.';
       if (command.action === 'answer') {
-        playCue('reject', audioRef.current);
-        setAnswerError(message);
-        setRejectShake((count) => count + 1);
-        requestAnimationFrame(() => {
-          answerInputRef.current?.focus();
-          answerInputRef.current?.select();
-        });
+        if (
+          activePhaseRef.current === 'match' &&
+          activeYourTurnRef.current &&
+          activeTurnRef.current === submittedTurn
+        ) {
+          playCue('reject', audioRef.current);
+          setAnswerError(message);
+          setRejectShake((count) => count + 1);
+          requestAnimationFrame(() => {
+            if (
+              requestEpoch === sessionEpochRef.current &&
+              activePhaseRef.current === 'match' &&
+              activeYourTurnRef.current &&
+              activeTurnRef.current === submittedTurn
+            ) {
+              answerInputRef.current?.focus();
+              answerInputRef.current?.select();
+            }
+          });
+        }
       } else {
         setError(message);
       }
     } finally {
-      sendingRef.current = false;
-      setPending(false);
+      if (requestEpoch === sessionEpochRef.current) {
+        sendingRef.current = false;
+        setPending(false);
+      }
+    }
+  };
+
+  const syncLiveAvatar = async (roomCode: string) => {
+    if (avatarSendingRef.current) return;
+    avatarSendingRef.current = true;
+    const startEpoch = sessionEpochRef.current;
+    try {
+      while (desiredAvatarRef.current !== null) {
+        const targetAvatar = desiredAvatarRef.current;
+        desiredAvatarRef.current = null;
+        const requestEpoch = sessionEpochRef.current;
+        const targetCode = latestCodeRef.current || roomCode;
+        if (!targetCode) break;
+
+        try {
+          const response = await fetch('/api/pressure', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ action: 'avatar', code: targetCode, avatar: targetAvatar }),
+          });
+          const payload = (await response.json().catch(() => ({}))) as RoomView & {
+            error?: string;
+          };
+          if (requestEpoch !== sessionEpochRef.current) return;
+          if (!response.ok) {
+            throw new Error(payload.error || 'Unable to update emblem.');
+          }
+          ingestRoom(payload);
+        } catch (reason) {
+          if (requestEpoch !== sessionEpochRef.current) return;
+          const message = reason instanceof Error ? reason.message : 'Unable to update emblem.';
+          setError(message);
+        }
+      }
+    } finally {
+      if (startEpoch === sessionEpochRef.current) {
+        avatarSendingRef.current = false;
+        setPendingAvatar(null);
+      }
     }
   };
 
@@ -681,7 +898,9 @@ export function Party() {
   const handleLiveAvatarChange = (next: AvatarId) => {
     selectAvatarLocally(next);
     if (!room) return;
-    void dispatchCommand({ action: 'avatar', code: room.code, avatar: next });
+    setPendingAvatar(next);
+    desiredAvatarRef.current = next;
+    void syncLiveAvatar(room.code);
   };
 
   const handleAnswerSubmit = (event: FormEvent) => {
@@ -696,17 +915,14 @@ export function Party() {
   };
 
   const cancelReconnect = () => {
-    sessionStorage.removeItem(ROOM_STORAGE_KEY);
-    setWatch('');
-    setConnected(false);
-    setError('');
+    clearRoomSession('');
   };
 
   const you = room?.players.find((player) => player.you) ?? null;
   const holder = room?.players.find((player) => player.holding) ?? null;
   const winner = room?.players.find((player) => player.winner) ?? null;
   const connectedPlayers = room?.players.filter((player) => player.online) ?? [];
-  const readyCount = room?.players.filter((player) => player.ready).length ?? 0;
+  const connectedReadyCount = connectedPlayers.filter((player) => player.ready).length;
   const aliveCount = room?.players.filter((player) => player.lives > 0).length ?? 0;
   const nextUpId = room ? findNextUpId(room.players) : null;
   const canStart =
@@ -732,13 +948,13 @@ export function Party() {
         ? room.used[room.used.length - 1]
         : null;
 
-  const finalStandings = room
-    ? [...room.players].sort((a, b) => {
-        if (a.winner !== b.winner) return a.winner ? -1 : 1;
-        if (a.lives !== b.lives) return b.lives - a.lives;
-        return a.id - b.id;
-      })
-    : [];
+  const finalStandings = room ? rankStandings(room.players) : [];
+  const answerShakeClass =
+    rejectShake > 0 && !reducedMotion
+      ? rejectShake % 2 === 1
+        ? 'answer-shake-a'
+        : 'answer-shake-b'
+      : '';
 
   return (
     <main className="mx-auto flex min-h-dvh w-full max-w-[1140px] flex-col px-3 py-3 sm:px-6 sm:py-6">
@@ -752,7 +968,7 @@ export function Party() {
                 PRESSURE PARTY
               </span>
               {!room && (
-                <span className="micro-label text-[10px] text-[#6c788e]">
+                <span className="micro-label text-[10px] text-[var(--text-dim)]">
                   CONTAINMENT ARENA
                 </span>
               )}
@@ -762,7 +978,7 @@ export function Party() {
           {room && (
             <div className="flex flex-wrap items-center gap-1.5 border-l border-white/10 pl-3">
               <div className="chamber-inset flex items-center gap-2 rounded-lg px-2.5 py-1">
-                <span className="micro-label text-[10px] text-[#6c788e]">CHAMBER</span>
+                <span className="micro-label text-[10px] text-[var(--text-dim)]">CHAMBER</span>
                 <span className="telemetry-num text-sm font-bold tracking-[0.14em] text-[#ff7a1a]">
                   {room.code}
                 </span>
@@ -832,6 +1048,7 @@ export function Party() {
           <button
             type="button"
             className="alloy-btn-ghost"
+            aria-label={audio.muted ? 'Unmute game audio' : 'Mute game audio'}
             aria-pressed={audio.muted}
             onClick={toggleMuted}
           >
@@ -887,11 +1104,9 @@ export function Party() {
               Reconnecting to chamber <strong className="telemetry-num">{watch}</strong>…
             </span>
           </div>
-          {!room && (
-            <button type="button" className="alloy-btn-ghost" onClick={cancelReconnect}>
-              Cancel
-            </button>
-          )}
+          <button type="button" className="alloy-btn-ghost" onClick={cancelReconnect}>
+            {room ? 'Disconnect / Exit' : 'Cancel'}
+          </button>
         </div>
       )}
 
@@ -925,21 +1140,21 @@ export function Party() {
               <div className="chamber-inset rounded-2xl p-3.5">
                 <span className="micro-label text-[#ff7a1a]">01 · HIDDEN FUSE</span>
                 <p className="mt-1.5 text-xs font-semibold text-white">Hidden 10–30s Fuse</p>
-                <p className="mt-1 text-[11px] leading-relaxed text-[#6c788e]">
+                <p className="mt-1 text-[11px] leading-relaxed text-[var(--text-dim)]">
                   No countdown clock. Detonates unpredictably on whoever holds the core.
                 </p>
               </div>
               <div className="chamber-inset rounded-2xl p-3.5">
                 <span className="micro-label text-[#38bdf8]">02 · EXACT MATCH</span>
                 <p className="mt-1.5 text-xs font-semibold text-white">Exact Unused Answers Pass</p>
-                <p className="mt-1 text-[11px] leading-relaxed text-[#6c788e]">
+                <p className="mt-1 text-[11px] leading-relaxed text-[var(--text-dim)]">
                   Canonical answers or aliases pass immediately. Repeats are locked out.
                 </p>
               </div>
               <div className="chamber-inset rounded-2xl p-3.5">
                 <span className="micro-label text-[#22d39b]">03 · OVERDRIVE</span>
                 <p className="mt-1.5 text-xs font-semibold text-white">60+ Pt Rare Answers Charge Extra Lives</p>
-                <p className="mt-1 text-[11px] leading-relaxed text-[#6c788e]">
+                <p className="mt-1 text-[11px] leading-relaxed text-[var(--text-dim)]">
                   Hit 180 charge points to restore +1 life, up to 5 lives max.
                 </p>
               </div>
@@ -986,7 +1201,7 @@ export function Party() {
                 {pending ? 'Opening Chamber…' : 'Create Chamber'}
               </button>
               {!name.trim() && (
-                <p className="mt-1.5 text-center text-xs text-[#6c788e]">
+                <p className="mt-1.5 text-center text-xs text-[var(--text-dim)]">
                   Enter a display name above to create or join a chamber.
                 </p>
               )}
@@ -995,7 +1210,7 @@ export function Party() {
             {/* Divider */}
             <div className="relative flex items-center py-0.5">
               <div className="flex-1 border-t border-white/10" />
-              <span className="micro-label px-3 text-[10px] text-[#6c788e]">
+              <span className="micro-label px-3 text-[10px] text-[var(--text-dim)]">
                 OR JOIN EXISTING CHAMBER
               </span>
               <div className="flex-1 border-t border-white/10" />
@@ -1055,8 +1270,8 @@ export function Party() {
           <div className="chamber-surface flex flex-col items-center gap-5 rounded-3xl p-5 sm:p-6">
             <PressureCore
               mode="lobby"
-              readyCount={readyCount}
-              totalPlayers={room.players.length}
+              readyCount={connectedReadyCount}
+              totalPlayers={connectedPlayers.length}
             />
 
             <div className="w-full space-y-3">
@@ -1082,7 +1297,7 @@ export function Party() {
                   </button>
                   <p
                     id="lobby-start-hint"
-                    className={`text-center text-xs ${
+                    className={`wrap-safe text-center text-xs ${
                       canStart ? 'text-[#22d39b]' : 'text-[#9da9bd]'
                     }`}
                   >
@@ -1136,7 +1351,7 @@ export function Party() {
                       />
                       <div className="min-w-0">
                         <div className="flex flex-wrap items-center gap-1.5">
-                          <span className="truncate font-semibold text-white">
+                          <span className="wrap-safe font-semibold text-white">
                             {player.name}
                           </span>
                           {player.you && (
@@ -1150,7 +1365,7 @@ export function Party() {
                             </span>
                           )}
                         </div>
-                        <span className="text-xs text-[#6c788e]">
+                        <span className="text-xs text-[var(--text-dim)]">
                           {AVATAR_LOOKUP[player.avatar].label}
                           {!player.online && ' · Offline'}
                         </span>
@@ -1160,7 +1375,7 @@ export function Party() {
                     <span
                       className={`micro-label shrink-0 rounded-full border px-2.5 py-1 text-[10px] ${
                         !player.online
-                          ? 'border-white/10 bg-white/5 text-[#6c788e]'
+                          ? 'border-white/10 bg-white/5 text-[var(--text-dim)]'
                           : player.ready
                             ? 'border-[#22d39b]/45 bg-[#22d39b]/15 text-[#22d39b]'
                             : 'border-white/10 bg-white/[0.04] text-[#9da9bd]'
@@ -1176,9 +1391,8 @@ export function Party() {
             {/* Live Emblem Switcher Strip */}
             <div className="chamber-panel rounded-3xl p-4 sm:p-5">
               <EmblemRadioPicker
-                value={you?.avatar ?? avatar}
+                value={pendingAvatar ?? you?.avatar ?? avatar}
                 onChange={handleLiveAvatarChange}
-                disabled={pending}
                 compact
               />
             </div>
@@ -1216,7 +1430,7 @@ export function Party() {
                     }`}
                   />
                   <span
-                    className={`micro-label text-xs ${
+                    className={`micro-label wrap-safe text-xs ${
                       room.yourTurn ? 'text-[#ff9aaa]' : 'text-[#9da9bd]'
                     }`}
                   >
@@ -1262,7 +1476,7 @@ export function Party() {
                   </div>
 
                   {/* Prompt Headline */}
-                  <h2 className="text-xl font-bold leading-snug text-white sm:text-2xl lg:text-[1.75rem]">
+                  <h2 className="wrap-safe text-xl font-bold leading-snug text-white sm:text-2xl lg:text-[1.75rem]">
                     {room.prompt}
                   </h2>
 
@@ -1270,7 +1484,7 @@ export function Party() {
                   <p
                     role="status"
                     aria-live="polite"
-                    className="chamber-inset rounded-xl px-3.5 py-2.5 text-sm text-[#cbd5e1]"
+                    className="chamber-inset wrap-safe rounded-xl px-3.5 py-2.5 text-sm text-[#cbd5e1]"
                   >
                     {room.event || (room.yourTurn ? 'Your turn — lock in a valid unused answer!' : 'Standing by for the next pass…')}
                   </p>
@@ -1280,16 +1494,9 @@ export function Party() {
               {/* Answer Console */}
               <div className="mt-4 border-t border-white/[0.08] pt-4">
                 {room.yourTurn ? (
-                  <motion.form
-                    key={`answer-form-${rejectShake}`}
-                    animate={
-                      rejectShake > 0 && !reducedMotion
-                        ? { x: [0, -10, 9, -6, 5, -2, 0] }
-                        : { x: 0 }
-                    }
-                    transition={{ duration: 0.36, ease: 'easeOut' }}
+                  <form
                     onSubmit={handleAnswerSubmit}
-                    className="space-y-2.5"
+                    className={`space-y-2.5 ${answerShakeClass}`}
                   >
                     <label htmlFor="party-answer" className="micro-label block text-[#ff9b52]">
                       Your Answer — Exact Unused Match
@@ -1325,13 +1532,13 @@ export function Party() {
                     {answerError && (
                       <p
                         role="alert"
-                        className="flex items-center gap-2 rounded-xl border border-[#ff3b5c]/45 bg-[#ff3b5c]/12 px-3 py-2 text-xs font-semibold text-[#ff99ab]"
+                        className="wrap-safe flex items-center gap-2 rounded-xl border border-[#ff3b5c]/45 bg-[#ff3b5c]/12 px-3 py-2 text-xs font-semibold text-[#ff99ab]"
                       >
                         <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#ff3b5c]" />
                         {answerError}
                       </p>
                     )}
-                  </motion.form>
+                  </form>
                 ) : you?.lives === 0 ? (
                   <div className="chamber-inset flex flex-wrap items-center justify-between gap-2 rounded-2xl px-4 py-3">
                     <div>
@@ -1343,10 +1550,10 @@ export function Party() {
                   </div>
                 ) : (
                   <div className="chamber-inset flex flex-wrap items-center justify-between gap-2 rounded-2xl px-4 py-3">
-                    <span className="text-sm text-[#9da9bd]">
-                      Stand by — <strong className="text-white">{holder?.name ?? 'Contender'}</strong> is on the clock. Be ready when the core rotates.
+                    <span className="wrap-safe text-sm text-[#9da9bd]">
+                      Stand by — <strong className="wrap-safe text-white">{holder?.name ?? 'Contender'}</strong> is on the clock. Be ready when the core rotates.
                     </span>
-                    <span className="micro-label text-[10px] text-[#6c788e]">
+                    <span className="micro-label text-[10px] text-[var(--text-dim)]">
                       FUSE HIDDEN
                     </span>
                   </div>
@@ -1361,13 +1568,13 @@ export function Party() {
             <div className="chamber-panel rounded-2xl p-3.5 sm:p-4">
               <div className="mb-2.5 flex items-center justify-between gap-2">
                 <span className="micro-label text-[#9da9bd]">Used Answers</span>
-                <span className="micro-label text-[11px] text-[#6c788e]">
+                <span className="micro-label text-[11px] text-[var(--text-dim)]">
                   {room.used.length} LOCKED
                 </span>
               </div>
 
               {room.used.length === 0 ? (
-                <p className="rounded-xl border border-dashed border-white/10 px-3 py-2.5 text-xs text-[#6c788e]">
+                <p className="rounded-xl border border-dashed border-white/10 px-3 py-2.5 text-xs text-[var(--text-dim)]">
                   No answers locked in yet — the first valid answer starts the chain.
                 </p>
               ) : (
@@ -1377,7 +1584,7 @@ export function Party() {
                     return (
                       <li
                         key={item}
-                        className={`rounded-lg border px-2.5 py-1 text-xs font-medium ${
+                        className={`wrap-safe max-w-full rounded-lg border px-2.5 py-1 text-xs font-medium ${
                           isLatest
                             ? 'border-[#ff7a1a]/55 bg-[#ff7a1a]/18 text-[#ffd5b5] shadow-[0_0_16px_-6px_rgba(255,122,26,0.65)]'
                             : 'border-white/[0.08] bg-white/[0.04] text-[#cbd5e1]'
@@ -1414,13 +1621,13 @@ export function Party() {
                       player.holding
                         ? 'border-[#ff7a1a]/70 bg-[#ff7a1a]/[0.1] shadow-[0_0_24px_-10px_rgba(255,122,26,0.55)]'
                         : eliminated
-                          ? 'border-white/[0.05] bg-[#080a0f]/60 opacity-55'
+                          ? 'border-white/[0.05] bg-[#080a0f]/75'
                           : 'border-white/[0.08] bg-[#0c1019]/85'
                     }`}
                   >
                     <div className="flex items-start justify-between gap-2">
                       <div className="flex min-w-0 items-center gap-2.5">
-                        <span className="telemetry-num text-[11px] font-semibold text-[#6c788e]">
+                        <span className="telemetry-num text-[11px] font-semibold text-[var(--text-dim)]">
                           {String(index + 1).padStart(2, '0')}
                         </span>
                         <AvatarEmblem
@@ -1433,8 +1640,8 @@ export function Party() {
                         <div className="min-w-0">
                           <div className="flex flex-wrap items-center gap-1">
                             <span
-                              className={`truncate text-sm font-semibold ${
-                                eliminated ? 'text-[#6c788e] line-through' : 'text-white'
+                              className={`wrap-safe text-sm font-semibold ${
+                                eliminated ? 'text-[var(--text-dim)] line-through' : 'text-white'
                               }`}
                             >
                               {player.name}
@@ -1468,7 +1675,7 @@ export function Party() {
                         </span>
                       )}
                       {eliminated && (
-                        <span className="micro-label shrink-0 rounded-full border border-[#ff3b5c]/30 bg-[#ff3b5c]/10 px-2 py-0.5 text-[9px] text-[#ff738b]">
+                        <span className="micro-label shrink-0 rounded-full border border-[#ff3b5c]/35 bg-[#ff3b5c]/12 px-2 py-0.5 text-[9px] text-[#ff94a6]">
                           ELIMINATED
                         </span>
                       )}
@@ -1478,7 +1685,7 @@ export function Party() {
                     <div className="mt-2.5 flex items-center justify-between gap-2 pl-6">
                       <LifePips lives={player.lives} compact />
                       {!eliminated && (
-                        <span className="telemetry-num text-[10px] text-[#6c788e]">
+                        <span className="telemetry-num text-[10px] text-[var(--text-dim)]">
                           {player.lives >= MAX_LIVES ? 'MAX' : `${player.meter}/${REWARD_MAX}`}
                         </span>
                       )}
@@ -1525,29 +1732,29 @@ export function Party() {
                 />
               </div>
 
-              <h1 className="text-2xl font-bold text-white sm:text-4xl">
+              <h1 className="wrap-safe text-2xl font-bold text-white sm:text-4xl">
                 {winner ? `${winner.name} Wins Pressure Party!` : 'Match Complete'}
               </h1>
-              <p role="status" className="mt-2 max-w-md text-sm text-[#9da9bd]">
+              <p role="status" className="wrap-safe mt-2 max-w-md text-sm text-[#9da9bd]">
                 {room.event}
               </p>
 
               {/* Match Telemetry Summary */}
               <div className="mt-6 grid w-full max-w-xl grid-cols-3 gap-2.5 sm:gap-3.5">
                 <div className="chamber-inset rounded-2xl p-3">
-                  <span className="micro-label text-[10px] text-[#6c788e]">TOTAL PASSES</span>
+                  <span className="micro-label text-[10px] text-[var(--text-dim)]">TOTAL PASSES</span>
                   <p className="telemetry-num mt-1 text-2xl font-bold text-[#ff7a1a]">
                     {room.matchPasses}
                   </p>
                 </div>
                 <div className="chamber-inset rounded-2xl p-3">
-                  <span className="micro-label text-[10px] text-[#6c788e]">SURVIVING LIVES</span>
+                  <span className="micro-label text-[10px] text-[var(--text-dim)]">SURVIVING LIVES</span>
                   <p className="telemetry-num mt-1 text-2xl font-bold text-[#22d39b]">
                     {winner?.lives ?? 0}
                   </p>
                 </div>
                 <div className="chamber-inset rounded-2xl p-3">
-                  <span className="micro-label text-[10px] text-[#6c788e]">CONTENDERS</span>
+                  <span className="micro-label text-[10px] text-[var(--text-dim)]">CONTENDERS</span>
                   <p className="telemetry-num mt-1 text-2xl font-bold text-white">
                     {room.players.length}
                   </p>
@@ -1588,7 +1795,7 @@ export function Party() {
             <div className="chamber-panel rounded-3xl p-5">
               <span className="micro-label text-[#9da9bd]">FINAL STANDINGS</span>
               <ol className="mt-3 space-y-2.5">
-                {finalStandings.map((player, rank) => (
+                {finalStandings.map(({ player, rankLabel }) => (
                   <li
                     key={player.id}
                     className={`flex items-center justify-between gap-3 rounded-2xl border px-3.5 py-3 ${
@@ -1599,11 +1806,11 @@ export function Party() {
                   >
                     <div className="flex min-w-0 items-center gap-3">
                       <span
-                        className={`telemetry-num w-6 text-sm font-bold ${
-                          player.winner ? 'text-[#f7c948]' : 'text-[#6c788e]'
+                        className={`telemetry-num w-9 shrink-0 text-sm font-bold ${
+                          player.winner ? 'text-[#f7c948]' : 'text-[var(--text-dim)]'
                         }`}
                       >
-                        #{rank + 1}
+                        {rankLabel}
                       </span>
                       <AvatarEmblem
                         avatar={player.avatar}
@@ -1614,7 +1821,7 @@ export function Party() {
                       />
                       <div className="min-w-0">
                         <div className="flex flex-wrap items-center gap-1.5">
-                          <span className="truncate font-semibold text-white">{player.name}</span>
+                          <span className="wrap-safe font-semibold text-white">{player.name}</span>
                           {player.winner && (
                             <span className="micro-label rounded bg-[#f7c948]/20 px-1.5 py-0.5 text-[10px] text-[#f7c948]">
                               WINNER
@@ -1626,7 +1833,7 @@ export function Party() {
                             </span>
                           )}
                         </div>
-                        <span className="text-xs text-[#6c788e]">
+                        <span className="text-xs text-[var(--text-dim)]">
                           {AVATAR_LOOKUP[player.avatar].label}
                         </span>
                       </div>
@@ -1640,9 +1847,8 @@ export function Party() {
 
             <div className="chamber-panel rounded-3xl p-5">
               <EmblemRadioPicker
-                value={you?.avatar ?? avatar}
+                value={pendingAvatar ?? you?.avatar ?? avatar}
                 onChange={handleLiveAvatarChange}
-                disabled={pending}
                 compact
               />
             </div>
