@@ -1,0 +1,92 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Player {
+  id        String   @id @default(uuid())
+  createdAt DateTime @default(now())
+  avatar    String   @default("volt")
+}
+
+model Question {
+  id            String            @id
+  category      String
+  subcategory   String
+  difficulty    String
+  accessibility String            @default("moderate")
+  published     Boolean           @default(true)
+  createdAt     DateTime          @default(now())
+  updatedAt     DateTime          @updatedAt
+  versions      QuestionVersion[]
+
+  @@index([published, category])
+}
+
+model QuestionVersion {
+  id             String   @id @default(uuid())
+  questionId     String
+  revision       Int
+  scoringVersion Int      @default(2)
+  prompt         String
+  sources        String[]
+  createdAt      DateTime @default(now())
+  question       Question @relation(fields: [questionId], references: [id])
+  answers        Answer[]
+
+  @@unique([questionId, revision])
+}
+
+model Answer {
+  id         String          @id @default(uuid())
+  versionId  String
+  canonical  String
+  normalized String
+  points     Int
+  fact       String?
+  version    QuestionVersion @relation(fields: [versionId], references: [id])
+  aliases    AnswerAlias[]
+
+  @@unique([versionId, normalized])
+}
+
+model AnswerAlias {
+  id         String  @id @default(dbgenerated("(gen_random_uuid())::text"))
+  answerId   String
+  normalized String
+  precise    String?
+  answer     Answer  @relation(fields: [answerId], references: [id], onDelete: Cascade)
+
+  @@unique([answerId, precise])
+}
+
+model PressureRoom {
+  code      String   @id
+  state     Json
+  expiresAt DateTime
+
+  @@index([expiresAt])
+}
+
+model PressureMatch {
+  id       String   @id @default(uuid())
+  roomCode String
+  winnerId String
+  players  Json
+  playedAt DateTime @default(now())
+
+  @@index([winnerId, playedAt])
+}
+
+model RateBucket {
+  key    String
+  window DateTime
+  count  Int      @default(1)
+
+  @@id([key, window])
+  @@index([window])
+}

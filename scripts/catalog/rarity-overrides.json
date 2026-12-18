@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "calibration": "Editorial familiarity estimates are not player-submission frequencies. Public polls and box-office records are proxies with limited scopes, not estimates of Pressure Party answer rates.",
+  "sources": {
+    "pokemon2020": "https://pokemon2020.pokemon.com/en-gb/",
+    "afiSilence": "https://catalog.afi.com/Catalog/moviedetails/55200",
+    "nobelFermi": "https://www.nobelprize.org/prizes/physics/1938/fermi/facts/",
+    "nobelDavisson": "https://www.nobelprize.org/prizes/physics/1937/davisson/facts/"
+  },
+  "questions": {
+    "dex-gen-2": {
+      "Tyranitar": {
+        "points": 10,
+        "reason": "Official 2020 Pokémon vote: Johto #2 (56,834 votes); a popularity proxy, not answer frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Lugia": {
+        "points": 10,
+        "reason": "Official 2020 Pokémon vote: Johto #3 (53,268 votes); a popularity proxy, not answer frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Ho-Oh": {
+        "points": 15,
+        "reason": "Official 2020 Pokémon vote: Johto #15 (18,278 votes); more familiar than its old tier implied.",
+        "familiarityEstimate": "familiar"
+      },
+      "Celebi": {
+        "points": 15,
+        "reason": "Official 2020 Pokémon vote: Johto #13 (20,492 votes); not a credible Uncharted pick.",
+        "familiarityEstimate": "familiar"
+      },
+      "Remoraid": {
+        "points": 100,
+        "reason": "Outside the poll's published Johto top 30; estimated as a deep cut, not measured answer frequency.",
+        "familiarityEstimate": "exceptionally obscure"
+      }
+    },
+    "dex-gen-3": {
+      "Kyogre": {
+        "points": 30,
+        "reason": "Official 2020 Pokémon vote: Hoenn #17 (15,585 votes); a known legendary, not an 85-point surprise.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Groudon": {
+        "points": 30,
+        "reason": "Official 2020 Pokémon vote: Hoenn #22 (11,982 votes); a known legendary, not an 85-point surprise.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Deoxys": {
+        "points": 30,
+        "reason": "Official 2020 Pokémon vote: Hoenn #23 (10,842 votes); not the rarest answer in this pool.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Nincada": {
+        "points": 100,
+        "reason": "Outside the poll's published Hoenn top 30; estimated as a deep cut, not measured answer frequency.",
+        "familiarityEstimate": "exceptionally obscure"
+      }
+    },
+    "oscar-best-picture-1990": {
+      "The Silence of the Lambs": {
+        "points": 15,
+        "reason": "AFI records $137m domestic gross and the film's five major Oscars; clearly too prominent for Uncharted.",
+        "familiarityEstimate": "familiar"
+      },
+      "The English Patient": {
+        "points": 100,
+        "reason": "Less readily recalled among the decade's winners; comparative editorial estimate, not answer-frequency data.",
+        "familiarityEstimate": "exceptionally obscure"
+      }
+    },
+    "nobel-physics-1920": {
+      "Enrico Fermi": {
+        "points": 30,
+        "reason": "Fermi statistics and his nuclear-research work give him broad science recognition; an estimate, not answer-frequency data.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Ernest Lawrence": {
+        "points": 85,
+        "reason": "His cyclotron and laboratory namesake aid recognition; less obscure than the specialist Davisson.",
+        "familiarityEstimate": "rare"
+      },
+      "Clinton Davisson": {
+        "points": 100,
+        "reason": "A specialist electron-diffraction laureate; selected as the pool's difficult answer by editorial estimate.",
+        "familiarityEstimate": "exceptionally obscure"
+      }
+    }
+  }
+}

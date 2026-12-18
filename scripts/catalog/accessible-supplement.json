@@ -1,0 +1,3576 @@
+[
+  {
+    "id": "geo-eurozone",
+    "prompt": "Name a country that uses the euro as its official currency.",
+    "category": "General knowledge",
+    "subcategory": "European geography",
+    "difficulty": "easy",
+    "sources": [
+      "https://european-union.europa.eu/institutions-law-budget/euro/countries-using-euro_en"
+    ],
+    "answers": [
+      {
+        "canonical": "Germany",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "France",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Italy",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Spain",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Netherlands",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Austria",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Belgium",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Greece",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Portugal",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Finland",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Ireland",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Croatia",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Slovakia",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Slovenia",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Lithuania",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Latvia",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Estonia",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Cyprus",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Luxembourg",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Bulgaria",
+        "aliases": [
+          "Republic of Bulgaria"
+        ],
+        "points": 60
+      },
+      {
+        "canonical": "Malta",
+        "aliases": [],
+        "points": 100
+      }
+    ],
+    "accessibility": "broad"
+  },
+  {
+    "id": "language-eu-official",
+    "prompt": "Name one of the 24 official languages of the European Union.",
+    "category": "Language",
+    "subcategory": "European Union languages",
+    "difficulty": "easy",
+    "sources": [
+      "https://european-union.europa.eu/principles-countries-history/languages_en"
+    ],
+    "answers": [
+      {
+        "canonical": "English",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "French",
+        "aliases": [
+          "Français"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "German",
+        "aliases": [
+          "Deutsch"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "Spanish",
+        "aliases": [
+          "Español"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "Italian",
+        "aliases": [
+          "Italiano"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "Dutch",
+        "aliases": [
+          "Nederlands"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "Portuguese",
+        "aliases": [
+          "Português"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "Greek",
+        "aliases": [
+          "Ελληνικά"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "Polish",
+        "aliases": [
+          "Polski"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "Swedish",
+        "aliases": [
+          "Svenska"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "Danish",
+        "aliases": [
+          "Dansk"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "Romanian",
+        "aliases": [
+          "Română"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "Finnish",
+        "aliases": [
+          "Suomi"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "Czech",
+        "aliases": [
+          "Čeština"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "Hungarian",
+        "aliases": [
+          "Magyar"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "Slovak",
+        "aliases": [
+          "Slovenčina"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "Croatian",
+        "aliases": [
+          "Hrvatski"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "Bulgarian",
+        "aliases": [
+          "Български"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "Lithuanian",
+        "aliases": [
+          "Lietuvių"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "Latvian",
+        "aliases": [
+          "Latviešu"
+        ],
+        "points": 60
+      },
+      {
+        "canonical": "Estonian",
+        "aliases": [
+          "Eesti keel"
+        ],
+        "points": 60
+      },
+      {
+        "canonical": "Slovenian",
+        "aliases": [
+          "Slovenščina"
+        ],
+        "points": 60
+      },
+      {
+        "canonical": "Irish",
+        "aliases": [
+          "Gaeilge"
+        ],
+        "points": 60
+      },
+      {
+        "canonical": "Maltese",
+        "aliases": [
+          "Malti"
+        ],
+        "points": 100
+      }
+    ],
+    "accessibility": "moderate"
+  },
+  {
+    "id": "geo-us-canada-border",
+    "prompt": "Name a U.S. state that shares a boundary with Canada.",
+    "category": "General knowledge",
+    "subcategory": "North American geography",
+    "difficulty": "easy",
+    "sources": [
+      "https://www.britannica.com/place/United-States/Boundaries"
+    ],
+    "answers": [
+      {
+        "canonical": "New York",
+        "aliases": [
+          "NY"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "Michigan",
+        "aliases": [
+          "MI"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "Washington",
+        "aliases": [
+          "WA"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "Maine",
+        "aliases": [
+          "ME"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "Alaska",
+        "aliases": [
+          "AK"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "Montana",
+        "aliases": [
+          "MT"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "Minnesota",
+        "aliases": [
+          "MN"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "Vermont",
+        "aliases": [
+          "VT"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "New Hampshire",
+        "aliases": [
+          "NH"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "Idaho",
+        "aliases": [
+          "ID"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "Ohio",
+        "aliases": [
+          "OH"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "Pennsylvania",
+        "aliases": [
+          "PA"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "North Dakota",
+        "aliases": [
+          "ND"
+        ],
+        "points": 100
+      }
+    ],
+    "accessibility": "broad"
+  },
+  {
+    "id": "tech-android-dessert",
+    "prompt": "Name an Android version released with a dessert-themed public name.",
+    "category": "Technology",
+    "subcategory": "Mobile software",
+    "difficulty": "easy",
+    "sources": [
+      "https://developer.android.com/reference/android/os/Build.VERSION_CODES_FULL"
+    ],
+    "answers": [
+      {
+        "canonical": "KitKat",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Lollipop",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Marshmallow",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Oreo",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Jelly Bean",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Nougat",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Pie",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Cupcake",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Donut",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Eclair",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Froyo",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Gingerbread",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Honeycomb",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Ice Cream Sandwich",
+        "aliases": [
+          "Android 4.0"
+        ],
+        "points": 100
+      }
+    ],
+    "accessibility": "specialist"
+  },
+  {
+    "id": "tech-macos-california",
+    "prompt": "Name a macOS release named after a California place or landmark.",
+    "category": "Technology",
+    "subcategory": "Operating systems",
+    "difficulty": "mixed",
+    "sources": [
+      "https://support.apple.com/en-us/109033"
+    ],
+    "answers": [
+      {
+        "canonical": "Yosemite",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Mojave",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Big Sur",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Monterey",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Catalina",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Ventura",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Sonoma",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Sequoia",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Mavericks",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "El Capitan",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Sierra",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "High Sierra",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Tahoe",
+        "aliases": [],
+        "points": 100
+      }
+    ],
+    "accessibility": "specialist"
+  },
+  {
+    "id": "tech-space-telescope",
+    "prompt": "Name a space telescope or space observatory listed by NASA.",
+    "category": "Technology",
+    "subcategory": "Space technology",
+    "difficulty": "mixed",
+    "sources": [
+      "https://science.nasa.gov/universe/observatories/"
+    ],
+    "answers": [
+      {
+        "canonical": "Hubble Space Telescope",
+        "aliases": [
+          "HST"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "James Webb Space Telescope",
+        "aliases": [
+          "JWST"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "Chandra X-ray Observatory",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Spitzer Space Telescope",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Kepler Space Telescope",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "TESS",
+        "aliases": [
+          "Transiting Exoplanet Survey Satellite"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "Fermi Gamma-ray Space Telescope",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Swift Observatory",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "NuSTAR",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Roman Space Telescope",
+        "aliases": [
+          "Nancy Grace Roman Space Telescope"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "IXPE",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Euclid",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Gaia",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Herschel Space Observatory",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Compton Gamma Ray Observatory",
+        "aliases": [],
+        "points": 100
+      }
+    ],
+    "accessibility": "specialist"
+  },
+  {
+    "id": "games-nintendo-system",
+    "prompt": "Name a video game system released by Nintendo.",
+    "category": "Video games",
+    "subcategory": "Nintendo hardware",
+    "difficulty": "easy",
+    "sources": [
+      "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Nintendo-History-625945.html",
+      "https://careers.nintendo.com/our-history/"
+    ],
+    "answers": [
+      {
+        "canonical": "Nintendo Switch",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Wii",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Nintendo DS",
+        "aliases": [
+          "DS"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "Game Boy",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Nintendo 64",
+        "aliases": [
+          "N64"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "Game Boy Advance",
+        "aliases": [
+          "GBA"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "Super Nintendo Entertainment System",
+        "aliases": [
+          "SNES",
+          "Super Nintendo",
+          "Super Famicom"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "Nintendo 3DS",
+        "aliases": [
+          "3DS"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "Nintendo Switch 2",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Nintendo Entertainment System",
+        "aliases": [
+          "NES",
+          "Famicom"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "GameCube",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Wii U",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Game Boy Color",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Pokémon Mini",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Game & Watch",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Virtual Boy",
+        "aliases": [],
+        "points": 100
+      }
+    ],
+    "accessibility": "moderate"
+  },
+  {
+    "id": "games-zelda-title",
+    "prompt": "Name a main-series game in The Legend of Zelda franchise.",
+    "category": "Video games",
+    "subcategory": "The Legend of Zelda",
+    "difficulty": "mixed",
+    "sources": [
+      "https://zelda.nintendo.com/about/"
+    ],
+    "answers": [
+      {
+        "canonical": "The Legend of Zelda",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Ocarina of Time",
+        "aliases": [
+          "The Legend of Zelda: Ocarina of Time"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "Breath of the Wild",
+        "aliases": [
+          "The Legend of Zelda: Breath of the Wild"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "Tears of the Kingdom",
+        "aliases": [
+          "The Legend of Zelda: Tears of the Kingdom"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "A Link to the Past",
+        "aliases": [
+          "The Legend of Zelda: A Link to the Past"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "Twilight Princess",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "The Wind Waker",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Majora’s Mask",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Skyward Sword",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Link’s Awakening",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "The Minish Cap",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Oracle of Ages",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Oracle of Seasons",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Spirit Tracks",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Phantom Hourglass",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "A Link Between Worlds",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Zelda II: The Adventure of Link",
+        "aliases": [
+          "Zelda II"
+        ],
+        "points": 60
+      },
+      {
+        "canonical": "The Legend of Zelda: Four Swords",
+        "aliases": [
+          "Four Swords"
+        ],
+        "points": 60
+      },
+      {
+        "canonical": "Tri Force Heroes",
+        "aliases": [
+          "The Legend of Zelda: Tri Force Heroes"
+        ],
+        "points": 60
+      },
+      {
+        "canonical": "Echoes of Wisdom",
+        "aliases": [
+          "The Legend of Zelda: Echoes of Wisdom"
+        ],
+        "points": 60
+      },
+      {
+        "canonical": "Four Swords Adventures",
+        "aliases": [],
+        "points": 100
+      }
+    ],
+    "accessibility": "moderate"
+  },
+  {
+    "id": "games-smash-64-roster",
+    "prompt": "Name one of the original 12 playable fighters in Super Smash Bros. for Nintendo 64.",
+    "category": "Video games",
+    "subcategory": "Fighting games",
+    "difficulty": "mixed",
+    "sources": [
+      "https://www.nintendo.com/us/store/products/super-smash-bros-64-switch/"
+    ],
+    "answers": [
+      {
+        "canonical": "Mario",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Pikachu",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Link",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Donkey Kong",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Kirby",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Yoshi",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Samus",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Fox",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Luigi",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Captain Falcon",
+        "aliases": [
+          "Captain Falcon (F-Zero)"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "Jigglypuff",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Ness",
+        "aliases": [],
+        "points": 100
+      }
+    ],
+    "accessibility": "moderate"
+  },
+  {
+    "id": "food-pasta-shape",
+    "prompt": "Name a recognized shape of pasta.",
+    "category": "Food",
+    "subcategory": "Pasta",
+    "difficulty": "easy",
+    "sources": [
+      "https://www.britannica.com/topic/pasta"
+    ],
+    "answers": [
+      {
+        "canonical": "Spaghetti",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Penne",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Macaroni",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Fusilli",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Fettuccine",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Ravioli",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Lasagne",
+        "aliases": [
+          "Lasagna"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "Rigatoni",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Orecchiette",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Farfalle",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Cavatappi",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Conchiglie",
+        "aliases": [
+          "Shell pasta"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "Gemelli",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Pici",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Trofie",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Paccheri",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Strozzapreti",
+        "aliases": [],
+        "points": 100
+      }
+    ],
+    "accessibility": "moderate"
+  },
+  {
+    "id": "food-sushi-form",
+    "prompt": "Name a common form or style of sushi.",
+    "category": "Food",
+    "subcategory": "Japanese cuisine",
+    "difficulty": "mixed",
+    "sources": [
+      "https://www.britannica.com/topic/sushi"
+    ],
+    "answers": [
+      {
+        "canonical": "Nigiri",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Maki",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Temaki",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Uramaki",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Sashimi",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Chirashi",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Inari",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Oshizushi",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Gunkan-maki",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Hosomaki",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Futomaki",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Narezushi",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Temari-zushi",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Kakinoha-zushi",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Hako-zushi",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Battera",
+        "aliases": [],
+        "points": 100
+      }
+    ],
+    "accessibility": "moderate"
+  },
+  {
+    "id": "food-culinary-herb",
+    "prompt": "Name a culinary herb commonly used fresh or dried.",
+    "category": "Food",
+    "subcategory": "Cooking ingredients",
+    "difficulty": "easy",
+    "sources": [
+      "https://www.britannica.com/topic/herb"
+    ],
+    "answers": [
+      {
+        "canonical": "Basil",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Parsley",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Mint",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Cilantro",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Rosemary",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Thyme",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Oregano",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Dill",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Sage",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Chives",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Tarragon",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Marjoram",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Bay leaf",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Lemongrass",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Chervil",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Lovage",
+        "aliases": [],
+        "points": 100
+      }
+    ],
+    "accessibility": "moderate"
+  },
+  {
+    "id": "language-nato",
+    "prompt": "Name a word in the current NATO phonetic alphabet.",
+    "category": "Language",
+    "subcategory": "Phonetic alphabets",
+    "difficulty": "easy",
+    "sources": [
+      "https://www.nato.int/cps/en/natohq/declassified_136216.htm"
+    ],
+    "answers": [
+      {
+        "canonical": "Alpha",
+        "aliases": [
+          "Alfa"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "Bravo",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Charlie",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Delta",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Echo",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Foxtrot",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Golf",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Hotel",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Zulu",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "India",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Kilo",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Lima",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Mike",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "November",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Oscar",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Papa",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Quebec",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Romeo",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Sierra",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Tango",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Uniform",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Victor",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Whiskey",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "X-ray",
+        "aliases": [
+          "Xray"
+        ],
+        "points": 60
+      },
+      {
+        "canonical": "Yankee",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Juliett",
+        "aliases": [],
+        "points": 100
+      }
+    ],
+    "accessibility": "moderate"
+  },
+  {
+    "id": "language-greek-letter",
+    "prompt": "Name a letter of the Greek alphabet.",
+    "category": "Language",
+    "subcategory": "Writing systems",
+    "difficulty": "easy",
+    "sources": [
+      "https://www.britannica.com/topic/Greek-alphabet"
+    ],
+    "answers": [
+      {
+        "canonical": "Alpha",
+        "aliases": [
+          "Alfa"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "Beta",
+        "aliases": [
+          "Vita"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "Gamma",
+        "aliases": [
+          "Gama"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "Delta",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Omega",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Epsilon",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Zeta",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Theta",
+        "aliases": [
+          "Thita"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "Lambda",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Sigma",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Eta",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Iota",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Kappa",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Mu",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Pi",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Nu",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Xi",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Omicron",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Rho",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Tau",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Upsilon",
+        "aliases": [],
+        "points": 85
+      },
+      {
+        "canonical": "Phi",
+        "aliases": [],
+        "points": 85
+      },
+      {
+        "canonical": "Chi",
+        "aliases": [
+          "Khi"
+        ],
+        "points": 85
+      },
+      {
+        "canonical": "Psi",
+        "aliases": [],
+        "points": 100
+      }
+    ],
+    "accessibility": "moderate"
+  },
+  {
+    "id": "lit-shakespeare-play",
+    "prompt": "Name a play listed by the Royal Shakespeare Company as written wholly or partly by William Shakespeare.",
+    "category": "Literature",
+    "subcategory": "Drama",
+    "difficulty": "easy",
+    "sources": [
+      "https://www.rsc.org.uk/shakespeares-plays"
+    ],
+    "answers": [
+      {
+        "canonical": "Hamlet",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Macbeth",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Romeo and Juliet",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "A Midsummer Night’s Dream",
+        "aliases": [
+          "A Midsummer Nights Dream"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "Othello",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "King Lear",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Julius Caesar",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "The Tempest",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Much Ado About Nothing",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Twelfth Night",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "The Merchant of Venice",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "As You Like It",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Richard III",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "The Taming of the Shrew",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Cymbeline",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "The Winter’s Tale",
+        "aliases": [
+          "The Winter Tale"
+        ],
+        "points": 60
+      },
+      {
+        "canonical": "All’s Well That Ends Well",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Antony and Cleopatra",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "The Comedy of Errors",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Coriolanus",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Henry IV, Part 1",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Henry IV, Part 2",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Henry V",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Henry VI, Part 1",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Henry VI, Part 2",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Henry VI, Part 3",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Henry VIII",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "King John",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Love’s Labour’s Lost",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Measure for Measure",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "The Merry Wives of Windsor",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Richard II",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "The Two Gentlemen of Verona",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "The Two Noble Kinsmen",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Titus Andronicus",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Troilus and Cressida",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Timon of Athens",
+        "aliases": [],
+        "points": 100
+      }
+    ],
+    "accessibility": "moderate"
+  },
+  {
+    "id": "lit-oz-books",
+    "prompt": "Name a book in L. Frank Baum’s original Oz series.",
+    "category": "Literature",
+    "subcategory": "Fantasy novels",
+    "difficulty": "mixed",
+    "sources": [
+      "https://www.loc.gov/exhibits/oz/oz.html"
+    ],
+    "answers": [
+      {
+        "canonical": "The Wonderful Wizard of Oz",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "The Marvelous Land of Oz",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Ozma of Oz",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Dorothy and the Wizard in Oz",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "The Road to Oz",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "The Emerald City of Oz",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "The Patchwork Girl of Oz",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Tik-Tok of Oz",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "The Scarecrow of Oz",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Glinda of Oz",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "The Lost Princess of Oz",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "The Tin Woodman of Oz",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "The Magic of Oz",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Rinkitink in Oz",
+        "aliases": [],
+        "points": 100
+      }
+    ],
+    "accessibility": "specialist"
+  },
+  {
+    "id": "lit-dickens-novel",
+    "prompt": "Name a novel written by Charles Dickens.",
+    "category": "Literature",
+    "subcategory": "Classic novels",
+    "difficulty": "easy",
+    "sources": [
+      "https://www.britannica.com/biography/Charles-Dickens"
+    ],
+    "answers": [
+      {
+        "canonical": "Oliver Twist",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Great Expectations",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "David Copperfield",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "A Tale of Two Cities",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Nicholas Nickleby",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Bleak House",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Little Dorrit",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "The Pickwick Papers",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Hard Times",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Our Mutual Friend",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Martin Chuzzlewit",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "The Old Curiosity Shop",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Dombey and Son",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Barnaby Rudge",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "The Mystery of Edwin Drood",
+        "aliases": [],
+        "points": 100
+      }
+    ],
+    "accessibility": "moderate"
+  },
+  {
+    "id": "astro-iau-constellation",
+    "prompt": "Name one of the 88 constellations officially recognized by the International Astronomical Union.",
+    "category": "Astronomy",
+    "subcategory": "Constellations",
+    "difficulty": "mixed",
+    "sources": [
+      "https://www.iau.org/public/themes/constellations/"
+    ],
+    "answers": [
+      {
+        "canonical": "Orion",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Ursa Major",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Cassiopeia",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Scorpius",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Leo",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Taurus",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Gemini",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Cygnus",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Pegasus",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Andromeda",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Aquila",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Canis Major",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Crux",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Lyra",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Draco",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Perseus",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Sagittarius",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Virgo",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Aries",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Cancer",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Ursa Minor",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Auriga",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Boötes",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Centaurus",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Cepheus",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Cetus",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Columba",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Corona Borealis",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Corvus",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Crater",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Eridanus",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Hercules",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Hydra",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Lepus",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Libra",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Ophiuchus",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Pavo",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Phoenix",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Pisces",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Puppis",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Serpens",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Antlia",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Apus",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Ara",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Camelopardalis",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Canes Venatici",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Capricornus",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Carina",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Chamaeleon",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Circinus",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Coma Berenices",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Dorado",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Equuleus",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Fornax",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Grus",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Lacerta",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Microscopium",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Monoceros",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Musca",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Norma",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Octans",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Pictor",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Reticulum",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Sculptor",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Scutum",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Sextans",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Triangulum",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Triangulum Australe",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Tucana",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Vela",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Volans",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Vulpecula",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Lynx",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Mensa",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Indus",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Horologium",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Hydrus",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Lupus",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Piscis Austrinus",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Corona Australis",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Telescopium",
+        "aliases": [],
+        "points": 85
+      },
+      {
+        "canonical": "Aquarius",
+        "aliases": [],
+        "points": 85
+      },
+      {
+        "canonical": "Canis Minor",
+        "aliases": [],
+        "points": 85
+      },
+      {
+        "canonical": "Delphinus",
+        "aliases": [],
+        "points": 85
+      },
+      {
+        "canonical": "Leo Minor",
+        "aliases": [],
+        "points": 85
+      },
+      {
+        "canonical": "Pyxis",
+        "aliases": [],
+        "points": 85
+      },
+      {
+        "canonical": "Sagitta",
+        "aliases": [],
+        "points": 85
+      },
+      {
+        "canonical": "Caelum",
+        "aliases": [],
+        "points": 100
+      }
+    ],
+    "accessibility": "specialist"
+  },
+  {
+    "id": "astro-saturn-moon",
+    "prompt": "Name one of Saturn’s ten largest moons by diameter.",
+    "category": "Astronomy",
+    "subcategory": "Solar system",
+    "difficulty": "mixed",
+    "sources": [
+      "https://science.nasa.gov/saturn/moons/"
+    ],
+    "answers": [
+      {
+        "canonical": "Titan",
+        "aliases": [
+          "Saturn VI"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "Enceladus",
+        "aliases": [
+          "Saturn II"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "Rhea",
+        "aliases": [
+          "Saturn V"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "Dione",
+        "aliases": [
+          "Saturn IV"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "Tethys",
+        "aliases": [
+          "Saturn III"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "Mimas",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Iapetus",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Hyperion",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Phoebe",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Janus",
+        "aliases": [],
+        "points": 100
+      }
+    ],
+    "accessibility": "specialist"
+  },
+  {
+    "id": "chem-scientist-eponym",
+    "prompt": "Name a chemical element whose name honors a scientist.",
+    "category": "Chemistry",
+    "subcategory": "Element names",
+    "difficulty": "mixed",
+    "sources": [
+      "https://www.nndc.bnl.gov/content/elements.html",
+      "https://iupac.org/what-we-do/periodic-table-of-elements/"
+    ],
+    "answers": [
+      {
+        "canonical": "Einsteinium",
+        "aliases": [
+          "Es"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "Curium",
+        "aliases": [
+          "Cm"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "Nobelium",
+        "aliases": [
+          "No"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "Fermium",
+        "aliases": [
+          "Fm"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "Mendelevium",
+        "aliases": [
+          "Md"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "Rutherfordium",
+        "aliases": [
+          "Rf"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "Lawrencium",
+        "aliases": [
+          "Lr"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "Seaborgium",
+        "aliases": [
+          "Sg"
+        ],
+        "points": 60
+      },
+      {
+        "canonical": "Bohrium",
+        "aliases": [
+          "Bh"
+        ],
+        "points": 60
+      },
+      {
+        "canonical": "Meitnerium",
+        "aliases": [
+          "Mt"
+        ],
+        "points": 60
+      },
+      {
+        "canonical": "Roentgenium",
+        "aliases": [
+          "Rg"
+        ],
+        "points": 60
+      },
+      {
+        "canonical": "Copernicium",
+        "aliases": [
+          "Cn"
+        ],
+        "points": 85
+      },
+      {
+        "canonical": "Oganesson",
+        "aliases": [
+          "Og"
+        ],
+        "points": 100
+      }
+    ],
+    "accessibility": "specialist"
+  },
+  {
+    "id": "chem-gas-room-temp",
+    "prompt": "Name an element that is a gas at ordinary room temperature and pressure.",
+    "category": "Chemistry",
+    "subcategory": "Elements",
+    "difficulty": "mixed",
+    "sources": [
+      "https://www.rsc.org/periodic-table"
+    ],
+    "answers": [
+      {
+        "canonical": "Oxygen",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Nitrogen",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Hydrogen",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Helium",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Neon",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Argon",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Fluorine",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Chlorine",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Krypton",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Xenon",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Radon",
+        "aliases": [],
+        "points": 100
+      }
+    ],
+    "accessibility": "specialist"
+  },
+  {
+    "id": "music-brass",
+    "prompt": "Name a brass musical instrument.",
+    "category": "Music",
+    "subcategory": "Instruments",
+    "difficulty": "easy",
+    "sources": [
+      "https://www.britannica.com/art/brass-instrument"
+    ],
+    "answers": [
+      {
+        "canonical": "Trumpet",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Trombone",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "French horn",
+        "aliases": [
+          "Horn"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "Tuba",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Cornet",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Euphonium",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Flugelhorn",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Baritone horn",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Bugle",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Sousaphone",
+        "aliases": [],
+        "points": 100
+      }
+    ],
+    "accessibility": "moderate"
+  },
+  {
+    "id": "music-percussion",
+    "prompt": "Name an orchestral percussion instrument.",
+    "category": "Music",
+    "subcategory": "Instruments",
+    "difficulty": "mixed",
+    "sources": [
+      "https://www.britannica.com/art/percussion-instrument"
+    ],
+    "answers": [
+      {
+        "canonical": "Timpani",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Snare drum",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Bass drum",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Cymbals",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Triangle",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Tambourine",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Xylophone",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Glockenspiel",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Marimba",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Vibraphone",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Tubular bells",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Castanets",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Wood block",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Claves",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Guiro",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Celesta",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Slapstick",
+        "aliases": [],
+        "points": 100
+      }
+    ],
+    "accessibility": "moderate"
+  },
+  {
+    "id": "music-woodwind",
+    "prompt": "Name a woodwind instrument used in an orchestra.",
+    "category": "Music",
+    "subcategory": "Instruments",
+    "difficulty": "easy",
+    "sources": [
+      "https://www.britannica.com/art/woodwind-instrument"
+    ],
+    "answers": [
+      {
+        "canonical": "Flute",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Clarinet",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Oboe",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Bassoon",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Piccolo",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "English horn",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Bass clarinet",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Contrabassoon",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Alto flute",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "E-flat clarinet",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Soprano saxophone",
+        "aliases": [],
+        "points": 100
+      }
+    ],
+    "accessibility": "moderate"
+  },
+  {
+    "id": "myth-olympian",
+    "prompt": "Name one of the Greek Olympians; Hestia or Dionysus may be counted in the final place depending on the tradition.",
+    "category": "Mythology",
+    "subcategory": "Greek mythology",
+    "difficulty": "easy",
+    "sources": [
+      "https://www.britannica.com/topic/Twelve-Olympians"
+    ],
+    "answers": [
+      {
+        "canonical": "Zeus",
+        "aliases": [
+          "Jupiter"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "Hera",
+        "aliases": [
+          "Juno"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "Athena",
+        "aliases": [
+          "Minerva"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "Apollo",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Poseidon",
+        "aliases": [
+          "Neptune"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "Aphrodite",
+        "aliases": [
+          "Venus"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "Ares",
+        "aliases": [
+          "Mars"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "Artemis",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Demeter",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Hermes",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Hephaestus",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Dionysus",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Hestia",
+        "aliases": [],
+        "points": 100
+      }
+    ],
+    "accessibility": "specialist"
+  },
+  {
+    "id": "myth-norse-deity",
+    "prompt": "Name a deity from Norse mythology.",
+    "category": "Mythology",
+    "subcategory": "Norse mythology",
+    "difficulty": "mixed",
+    "sources": [
+      "https://www.britannica.com/topic/Norse-mythology"
+    ],
+    "answers": [
+      {
+        "canonical": "Odin",
+        "aliases": [
+          "Woden"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "Thor",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Loki",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Freya",
+        "aliases": [
+          "Freyja"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "Frigg",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Tyr",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Baldr",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Heimdall",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Njord",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Freyr",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Hel",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Skadi",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Idun",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Bragi",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Sif",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Ullr",
+        "aliases": [],
+        "points": 100
+      }
+    ],
+    "accessibility": "specialist"
+  },
+  {
+    "id": "animal-penguin",
+    "prompt": "Name a living species of penguin.",
+    "category": "Animals",
+    "subcategory": "Birds",
+    "difficulty": "easy",
+    "sources": [
+      "https://www.britannica.com/animal/penguin"
+    ],
+    "answers": [
+      {
+        "canonical": "Emperor penguin",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "King penguin",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Adelie penguin",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "African penguin",
+        "aliases": [
+          "Jackass penguin"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "Chinstrap penguin",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Gentoo penguin",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Little penguin",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Macaroni penguin",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Royal penguin",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Fiordland penguin",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Yellow-eyed penguin",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Humboldt penguin",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Magellanic penguin",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Galapagos penguin",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Northern rockhopper penguin",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Southern rockhopper penguin",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Snares penguin",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Erect-crested penguin",
+        "aliases": [],
+        "points": 100
+      }
+    ],
+    "accessibility": "specialist"
+  },
+  {
+    "id": "animal-seal",
+    "prompt": "Name a species of seal.",
+    "category": "Animals",
+    "subcategory": "Marine mammals",
+    "difficulty": "mixed",
+    "sources": [
+      "https://www.fisheries.noaa.gov/national/marine-mammal-protection/seals"
+    ],
+    "answers": [
+      {
+        "canonical": "Harbor seal",
+        "aliases": [
+          "Harbour seal"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "Gray seal",
+        "aliases": [
+          "Grey seal"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "Harp seal",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Leopard seal",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Weddell seal",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Ringed seal",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Bearded seal",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Hooded seal",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Ribbon seal",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Ross seal",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Spotted seal",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Baikal seal",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Northern elephant seal",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Southern elephant seal",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Hawaiian monk seal",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Mediterranean monk seal",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Crabeater seal",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Caspian seal",
+        "aliases": [],
+        "points": 100
+      }
+    ],
+    "accessibility": "specialist"
+  },
+  {
+    "id": "pop-pixar-film",
+    "prompt": "Name a feature film produced by Pixar Animation Studios.",
+    "category": "Popular culture",
+    "subcategory": "Animation",
+    "difficulty": "easy",
+    "sources": [
+      "https://www.pixar.com/feature-films"
+    ],
+    "answers": [
+      {
+        "canonical": "Toy Story",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Finding Nemo",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "The Incredibles",
+        "aliases": [
+          "The Incredibles: The Movie"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "Monsters, Inc.",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Inside Out 2",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Up",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "WALL-E",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Inside Out",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Coco",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Ratatouille",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Brave",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Cars",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Soul",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "A Bug’s Life",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Toy Story 2",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Toy Story 3",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Cars 2",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Monsters University",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Finding Dory",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Cars 3",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Incredibles 2",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Toy Story 4",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Lightyear",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Toy Story 5",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Hoppers",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Elio",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Luca",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Turning Red",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Elemental",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Onward",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "The Good Dinosaur",
+        "aliases": [],
+        "points": 100
+      }
+    ],
+    "accessibility": "specialist"
+  },
+  {
+    "id": "pop-ghibli-film",
+    "prompt": "Name a feature-length animated film produced by Studio Ghibli.",
+    "category": "Popular culture",
+    "subcategory": "Animation",
+    "difficulty": "easy",
+    "sources": [
+      "https://www.ghibli.jp/works/"
+    ],
+    "answers": [
+      {
+        "canonical": "My Neighbor Totoro",
+        "aliases": [
+          "My Neighbour Totoro"
+        ],
+        "points": 15
+      },
+      {
+        "canonical": "Spirited Away",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Kiki’s Delivery Service",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Princess Mononoke",
+        "aliases": [],
+        "points": 15
+      },
+      {
+        "canonical": "Howl’s Moving Castle",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Ponyo",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Castle in the Sky",
+        "aliases": [
+          "Laputa: Castle in the Sky"
+        ],
+        "points": 35
+      },
+      {
+        "canonical": "The Wind Rises",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Nausicaä of the Valley of the Wind",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Porco Rosso",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "Whisper of the Heart",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "The Cat Returns",
+        "aliases": [],
+        "points": 35
+      },
+      {
+        "canonical": "When Marnie Was There",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "The Secret World of Arrietty",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "The Tale of the Princess Kaguya",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Only Yesterday",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Grave of the Fireflies",
+        "aliases": [
+          "The Grave of the Fireflies"
+        ],
+        "points": 60
+      },
+      {
+        "canonical": "Pom Poko",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "My Neighbors the Yamadas",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Tales from Earthsea",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "From Up on Poppy Hill",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "The Boy and the Heron",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Earwig and the Witch",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "The Red Turtle",
+        "aliases": [],
+        "points": 60
+      },
+      {
+        "canonical": "Ocean Waves",
+        "aliases": [],
+        "points": 100
+      }
+    ],
+    "accessibility": "specialist"
+  }
+]

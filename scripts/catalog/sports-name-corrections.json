@@ -1,0 +1,53 @@
+{
+  "note": "Question-specific canonical-name corrections verified against Olympedia athlete records. Aliases are limited to documented used names, full names, and unique surnames; unaccented spellings match through Unicode normalization.",
+  "questions": {
+    "olympic-gold-rowing-men-s-double-sculls": {
+      "Iztok op": {"canonical":"Iztok Čop","aliases":["Čop"],"source":"https://www.olympedia.org/athletes/39677"},
+      "Luka pik": {"canonical":"Luka Špik","aliases":["Špik"],"source":"https://www.olympedia.org/athletes/39682"},
+      "Martin Sinkovi": {"canonical":"Martin Sinković","aliases":[],"source":"https://www.olympedia.org/athletes/121441"},
+      "Valent Sinkovi": {"canonical":"Valent Sinković","aliases":[],"source":"https://www.olympedia.org/athletes/121485"},
+      "Klaus Krppelien": {"canonical":"Klaus Kröppelien","aliases":["Kröppelien"],"source":"https://www.olympedia.org/athletes/37628"},
+      "Sbastien Jean Servais Vielledent": {"canonical":"Sébastien Vieilledent","aliases":["Vieilledent","Sébastien Jean Servais Vieilledent"],"source":"https://www.olympedia.org/athletes/37124"},
+      "Vclav Kozk": {"canonical":"Václav Kozák","aliases":["Kozák"],"source":"https://www.olympedia.org/athletes/40009"}
+    },
+    "olympic-gold-gymnastics-men-s-pommelled-horse": {
+      "Marius Daniel Urzic": {"canonical":"Marius Urzică","aliases":["Urzică","Marius Daniel Urzică"],"source":"https://www.olympedia.org/athletes/30969"},
+      "Zoltn Magyar": {"canonical":"Zoltán Magyar","aliases":["Magyar"],"source":"https://www.olympedia.org/event_names/322"},
+      "Hermann Hnggi": {"canonical":"Hermann Hänggi","aliases":["Hänggi"],"source":"https://www.olympedia.org/athletes/31024"},
+      "Istvn Pelle": {"canonical":"István Pelle","aliases":["Pelle"],"source":"https://www.olympedia.org/athletes/30408"},
+      "Krisztin Berki": {"canonical":"Krisztián Berki","aliases":["Berki"],"source":"https://www.olympedia.org/athletes/126558"}
+    },
+    "olympic-gold-boxing-men-s-flyweight": {
+      "Robeisy Eloy Ramrez Carrazana": {"canonical":"Robeisy Ramírez","aliases":["Ramírez","Robeisy Eloy Ramírez Carrazana"],"source":"https://www.olympedia.org/athletes/123508"},
+      "Gyula Trk": {"canonical":"Gyula Török","aliases":["Török"],"source":"https://www.olympedia.org/athletes/3849"},
+      "Istvn nekes": {"canonical":"István Énekes","aliases":["Énekes"],"source":"https://www.olympedia.org/athletes/3791"},
+      "Pascual Nicols Prez Alonso": {"canonical":"Pascual Pérez","aliases":["Pérez","Pascual Nicolás Pérez Alonso"],"source":"https://www.olympedia.org/athletes/4990"}
+    },
+    "olympic-gold-wrestling-men-s-featherweight-greco-roman": {
+      "Istvn Majoros": {"canonical":"István Majoros","aliases":["Majoros"],"source":"https://www.olympedia.org/athletes/95069"}
+    },
+    "olympic-gold-boxing-men-s-bantamweight": {
+      "Istvn Kovcs": {"canonical":"István Kovács","aliases":["Kovács","Ko-Ko"],"source":"https://www.olympedia.org/athletes/3814"},
+      "Pentti Olavi Hmlinen": {"canonical":"Pentti Hämäläinen","aliases":["Hämäläinen","Pentti Olavi Hämäläinen"],"source":"https://www.olympedia.org/athletes/2936"},
+      "Robeisy Eloy Ramrez Carrazana": {"canonical":"Robeisy Ramírez","aliases":["Ramírez","Robeisy Eloy Ramírez Carrazana"],"source":"https://www.olympedia.org/athletes/123508"},
+      "Jol Casamayor Johnson": {"canonical":"Joel Casamayor","aliases":["Casamayor","Joel Casamayor Johnson"],"source":"https://www.olympedia.org/athletes/1645"},
+      "Juan Bautista Hernndez Prez": {"canonical":"Juan Hernández Pérez","aliases":["Hernández Pérez","Juan Bautista Hernández Pérez"],"source":"https://www.olympedia.org/athletes/1657"},
+      "Tibor Csk": {"canonical":"Tibor Csík","aliases":["Csík"],"source":"https://www.olympedia.org/athletes/3788"}
+    },
+    "olympic-gold-athletics-men-s-pole-vault": {
+      "Tadeusz lusarski": {"canonical":"Tadeusz Ślusarski","aliases":["Ślusarski"],"source":"https://www.olympedia.org/athletes/74839"},
+      "Wadysaw Kozakiewicz": {"canonical":"Władysław Kozakiewicz","aliases":["Kozakiewicz"],"source":"https://www.olympedia.org/athletes/74763"}
+    },
+    "olympic-gold-canoeing-women-s-kayak-singles-500-metres": {
+      "Rita Kbn": {"canonical":"Rita Kőbán","aliases":["Kőbán"],"source":"https://www.olympedia.org/athletes/10026"},
+      "Danuta Kozk": {"canonical":"Danuta Kozák","aliases":["Kozák"],"source":"https://www.olympedia.org/athletes/116671"}
+    },
+    "olympic-gold-archery-men-s-individual": {
+      "Sbastien Flte": {"canonical":"Sébastien Flûte","aliases":["Flûte"],"source":"https://www.olympedia.org/athletes/471"}
+    },
+    "olympic-gold-rowing-women-s-single-sculls": {
+      "Valeria Roca-Rcil (-van Grningen)": {"canonical":"Valeria Roșca-Răcilă","aliases":["Valeria Răcilă","Răcilă"],"source":"https://www.olympedia.org/athletes/39526"},
+      "Miroslava \"Mirka\" Topinkov Knapkov": {"canonical":"Miroslava Topinková Knapková","aliases":["Mirka Topinková Knapková","Mirka Knapková","Knapková"],"source":"https://www.olympedia.org/athletes/104162"}
+    }
+  }
+}

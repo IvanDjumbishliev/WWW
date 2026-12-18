@@ -1,0 +1,3041 @@
+{
+  "version": 2,
+  "calibration": "Explicit editorial estimates; not measured player answer frequencies. Each question has one designated Uncharted answer.",
+  "questions": {
+    "geo-eurozone": {
+      "Germany": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "France": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Italy": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Spain": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Netherlands": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Austria": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Belgium": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Greece": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Portugal": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Finland": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Ireland": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Croatia": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Slovakia": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Slovenia": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Lithuania": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Latvia": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Estonia": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Cyprus": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Luxembourg": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Malta": {
+        "points": 100,
+        "reason": "Selected as this pool’s editorial deep cut because its name is a comparatively specialist or less frequently recalled example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "exceptionally obscure"
+      },
+      "Bulgaria": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      }
+    },
+    "geo-us-canada-border": {
+      "New York": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Michigan": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Washington": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Maine": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Alaska": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Montana": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "North Dakota": {
+        "points": 100,
+        "reason": "Selected as this pool’s editorial deep cut because its name is a comparatively specialist or less frequently recalled example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "exceptionally obscure"
+      },
+      "Minnesota": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Vermont": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "New Hampshire": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Idaho": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Ohio": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Pennsylvania": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      }
+    },
+    "tech-android-dessert": {
+      "KitKat": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Lollipop": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Marshmallow": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Oreo": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Jelly Bean": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Nougat": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Pie": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Cupcake": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Donut": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Eclair": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Froyo": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Gingerbread": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Honeycomb": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Ice Cream Sandwich": {
+        "points": 100,
+        "reason": "Selected as this pool’s editorial deep cut because its name is a comparatively specialist or less frequently recalled example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "exceptionally obscure"
+      }
+    },
+    "tech-macos-california": {
+      "Yosemite": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Mojave": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Big Sur": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Monterey": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Catalina": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Ventura": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Sonoma": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Sequoia": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "El Capitan": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Sierra": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "High Sierra": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Tahoe": {
+        "points": 100,
+        "reason": "Selected as this pool’s editorial deep cut because its name is a comparatively specialist or less frequently recalled example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "exceptionally obscure"
+      },
+      "Mavericks": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      }
+    },
+    "tech-space-telescope": {
+      "Hubble Space Telescope": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "James Webb Space Telescope": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Chandra X-ray Observatory": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Spitzer Space Telescope": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Kepler Space Telescope": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "TESS": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Fermi Gamma-ray Space Telescope": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Swift Observatory": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "NuSTAR": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Roman Space Telescope": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "IXPE": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Euclid": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Gaia": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Herschel Space Observatory": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Compton Gamma Ray Observatory": {
+        "points": 100,
+        "reason": "Selected as this pool’s editorial deep cut because its name is a comparatively specialist or less frequently recalled example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "exceptionally obscure"
+      }
+    },
+    "games-nintendo-system": {
+      "Nintendo Switch": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Wii": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Nintendo DS": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Game Boy": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Nintendo 64": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Game Boy Advance": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Super Nintendo Entertainment System": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Nintendo 3DS": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Nintendo Entertainment System": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "GameCube": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Wii U": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Game Boy Color": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Virtual Boy": {
+        "points": 100,
+        "reason": "Selected as this pool’s editorial deep cut because its name is a comparatively specialist or less frequently recalled example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "exceptionally obscure"
+      },
+      "Pokémon Mini": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Game & Watch": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Nintendo Switch 2": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      }
+    },
+    "games-zelda-title": {
+      "The Legend of Zelda": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Ocarina of Time": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Breath of the Wild": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Tears of the Kingdom": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "A Link to the Past": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Twilight Princess": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "The Wind Waker": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Majora’s Mask": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Skyward Sword": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Link’s Awakening": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "The Minish Cap": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Oracle of Ages": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Oracle of Seasons": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Spirit Tracks": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Phantom Hourglass": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "A Link Between Worlds": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Four Swords Adventures": {
+        "points": 100,
+        "reason": "Selected as this pool’s editorial deep cut because its name is a comparatively specialist or less frequently recalled example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "exceptionally obscure"
+      },
+      "Zelda II: The Adventure of Link": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "The Legend of Zelda: Four Swords": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Tri Force Heroes": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Echoes of Wisdom": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      }
+    },
+    "games-smash-64-roster": {
+      "Mario": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Pikachu": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Link": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Donkey Kong": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Kirby": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Yoshi": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Samus": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Fox": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Luigi": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Captain Falcon": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Ness": {
+        "points": 100,
+        "reason": "Selected as this pool’s editorial deep cut because its name is a comparatively specialist or less frequently recalled example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "exceptionally obscure"
+      },
+      "Jigglypuff": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      }
+    },
+    "food-pasta-shape": {
+      "Spaghetti": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Penne": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Macaroni": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Fusilli": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Fettuccine": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Ravioli": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Lasagne": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Rigatoni": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Orecchiette": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Farfalle": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Cavatappi": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Conchiglie": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Gemelli": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Pici": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Trofie": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Paccheri": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Strozzapreti": {
+        "points": 100,
+        "reason": "Selected as this pool’s editorial deep cut because its name is a comparatively specialist or less frequently recalled example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "exceptionally obscure"
+      }
+    },
+    "food-sushi-form": {
+      "Nigiri": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Maki": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Temaki": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Uramaki": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Sashimi": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Chirashi": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Inari": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Oshizushi": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Gunkan-maki": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Hosomaki": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Futomaki": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Narezushi": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Temari-zushi": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Kakinoha-zushi": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Hako-zushi": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Battera": {
+        "points": 100,
+        "reason": "Selected as this pool’s editorial deep cut because its name is a comparatively specialist or less frequently recalled example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "exceptionally obscure"
+      }
+    },
+    "food-culinary-herb": {
+      "Basil": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Parsley": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Mint": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Cilantro": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Rosemary": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Thyme": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Oregano": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Dill": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Sage": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Chives": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Tarragon": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Marjoram": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Bay leaf": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Lemongrass": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Chervil": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Lovage": {
+        "points": 100,
+        "reason": "Selected as this pool’s editorial deep cut because its name is a comparatively specialist or less frequently recalled example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "exceptionally obscure"
+      }
+    },
+    "language-nato": {
+      "Alpha": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Bravo": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Charlie": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Delta": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Echo": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Foxtrot": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Golf": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Hotel": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "India": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Juliett": {
+        "points": 100,
+        "reason": "Selected as this pool’s editorial deep cut because its name is a comparatively specialist or less frequently recalled example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "exceptionally obscure"
+      },
+      "Kilo": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Lima": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Mike": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "November": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Oscar": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Papa": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Quebec": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Romeo": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Sierra": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Tango": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Uniform": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Victor": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Whiskey": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "X-ray": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Yankee": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Zulu": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      }
+    },
+    "language-greek-letter": {
+      "Alpha": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Beta": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Gamma": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Delta": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Omega": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Epsilon": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Zeta": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Theta": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Lambda": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Sigma": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Eta": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Iota": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Kappa": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Mu": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Pi": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Nu": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Xi": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Omicron": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Rho": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Tau": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Upsilon": {
+        "points": 85,
+        "reason": "Placed near the deep end because it is a more specialist name within this answer pool. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very obscure"
+      },
+      "Phi": {
+        "points": 85,
+        "reason": "Placed near the deep end because it is a more specialist name within this answer pool. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very obscure"
+      },
+      "Chi": {
+        "points": 85,
+        "reason": "Placed near the deep end because it is a more specialist name within this answer pool. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very obscure"
+      },
+      "Psi": {
+        "points": 100,
+        "reason": "Selected as this pool’s editorial deep cut because its name is a comparatively specialist or less frequently recalled example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "exceptionally obscure"
+      }
+    },
+    "lit-shakespeare-play": {
+      "Hamlet": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Macbeth": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Romeo and Juliet": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "A Midsummer Night’s Dream": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Othello": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "King Lear": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Julius Caesar": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "The Tempest": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Much Ado About Nothing": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Twelfth Night": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "The Merchant of Venice": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "As You Like It": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Richard III": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "The Taming of the Shrew": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Cymbeline": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "The Winter’s Tale": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Timon of Athens": {
+        "points": 100,
+        "reason": "Selected as this pool’s editorial deep cut because its name is a comparatively specialist or less frequently recalled example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "exceptionally obscure"
+      },
+      "All’s Well That Ends Well": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Antony and Cleopatra": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "The Comedy of Errors": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Coriolanus": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Henry IV, Part 1": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Henry IV, Part 2": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Henry V": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Henry VI, Part 1": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Henry VI, Part 2": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Henry VI, Part 3": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Henry VIII": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "King John": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Love’s Labour’s Lost": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Measure for Measure": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "The Merry Wives of Windsor": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Richard II": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "The Two Gentlemen of Verona": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "The Two Noble Kinsmen": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Titus Andronicus": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Troilus and Cressida": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      }
+    },
+    "lit-oz-books": {
+      "The Wonderful Wizard of Oz": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "The Marvelous Land of Oz": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Ozma of Oz": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Dorothy and the Wizard in Oz": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "The Road to Oz": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "The Emerald City of Oz": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "The Patchwork Girl of Oz": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Tik-Tok of Oz": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "The Scarecrow of Oz": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Rinkitink in Oz": {
+        "points": 100,
+        "reason": "Selected as this pool’s editorial deep cut because its name is a comparatively specialist or less frequently recalled example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "exceptionally obscure"
+      },
+      "The Lost Princess of Oz": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "The Tin Woodman of Oz": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "The Magic of Oz": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Glinda of Oz": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      }
+    },
+    "lit-dickens-novel": {
+      "Oliver Twist": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Great Expectations": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "David Copperfield": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "A Tale of Two Cities": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Nicholas Nickleby": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Bleak House": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Little Dorrit": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "The Pickwick Papers": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Hard Times": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Our Mutual Friend": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Martin Chuzzlewit": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "The Old Curiosity Shop": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Dombey and Son": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Barnaby Rudge": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "The Mystery of Edwin Drood": {
+        "points": 100,
+        "reason": "Selected as this pool’s editorial deep cut because its name is a comparatively specialist or less frequently recalled example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "exceptionally obscure"
+      }
+    },
+    "astro-iau-constellation": {
+      "Orion": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Ursa Major": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Cassiopeia": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Scorpius": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Leo": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Taurus": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Gemini": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Cygnus": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Pegasus": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Andromeda": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Aquila": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Canis Major": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Crux": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Lyra": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Draco": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Perseus": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Sagittarius": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Virgo": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Aries": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Cancer": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Auriga": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Centaurus": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Cepheus": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Cetus": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Columba": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Corona Borealis": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Corvus": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Crater": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Eridanus": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Hercules": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Hydra": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Lepus": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Libra": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Ophiuchus": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Pavo": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Phoenix": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Pisces": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Puppis": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Serpens": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Antlia": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Apus": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Ara": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Caelum": {
+        "points": 100,
+        "reason": "Selected as this pool’s editorial deep cut because its name is a comparatively specialist or less frequently recalled example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "exceptionally obscure"
+      },
+      "Camelopardalis": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Canes Venatici": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Capricornus": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Carina": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Chamaeleon": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Circinus": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Coma Berenices": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Dorado": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Equuleus": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Fornax": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Grus": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Lacerta": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Microscopium": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Monoceros": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Musca": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Norma": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Octans": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Pictor": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Reticulum": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Sculptor": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Scutum": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Sextans": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Triangulum": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Triangulum Australe": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Tucana": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Vela": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Volans": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Vulpecula": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Lynx": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Mensa": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Indus": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Horologium": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Hydrus": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Lupus": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Piscis Austrinus": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Corona Australis": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Telescopium": {
+        "points": 85,
+        "reason": "Placed near the deep end because it is a more specialist name within this answer pool. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very obscure"
+      },
+      "Aquarius": {
+        "points": 85,
+        "reason": "Placed near the deep end because it is a more specialist name within this answer pool. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very obscure"
+      },
+      "Canis Minor": {
+        "points": 85,
+        "reason": "Placed near the deep end because it is a more specialist name within this answer pool. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very obscure"
+      },
+      "Delphinus": {
+        "points": 85,
+        "reason": "Placed near the deep end because it is a more specialist name within this answer pool. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very obscure"
+      },
+      "Leo Minor": {
+        "points": 85,
+        "reason": "Placed near the deep end because it is a more specialist name within this answer pool. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very obscure"
+      },
+      "Pyxis": {
+        "points": 85,
+        "reason": "Placed near the deep end because it is a more specialist name within this answer pool. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very obscure"
+      },
+      "Sagitta": {
+        "points": 85,
+        "reason": "Placed near the deep end because it is a more specialist name within this answer pool. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very obscure"
+      },
+      "Ursa Minor": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Boötes": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      }
+    },
+    "astro-saturn-moon": {
+      "Titan": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Enceladus": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Rhea": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Dione": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Tethys": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Mimas": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Iapetus": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Hyperion": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Phoebe": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Janus": {
+        "points": 100,
+        "reason": "Selected as this pool’s editorial deep cut because its name is a comparatively specialist or less frequently recalled example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "exceptionally obscure"
+      }
+    },
+    "chem-gas-room-temp": {
+      "Oxygen": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Nitrogen": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Hydrogen": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Helium": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Neon": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Argon": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Fluorine": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Chlorine": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Krypton": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Xenon": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Radon": {
+        "points": 100,
+        "reason": "Selected as this pool’s editorial deep cut because its name is a comparatively specialist or less frequently recalled example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "exceptionally obscure"
+      }
+    },
+    "music-brass": {
+      "Trumpet": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Trombone": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "French horn": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Tuba": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Cornet": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Euphonium": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Flugelhorn": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Baritone horn": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Sousaphone": {
+        "points": 100,
+        "reason": "Selected as this pool’s editorial deep cut because its name is a comparatively specialist or less frequently recalled example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "exceptionally obscure"
+      },
+      "Bugle": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      }
+    },
+    "music-percussion": {
+      "Timpani": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Snare drum": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Bass drum": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Cymbals": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Triangle": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Tambourine": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Xylophone": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Glockenspiel": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Marimba": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Vibraphone": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Tubular bells": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Castanets": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Wood block": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Claves": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Guiro": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Celesta": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Slapstick": {
+        "points": 100,
+        "reason": "Selected as this pool’s editorial deep cut because its name is a comparatively specialist or less frequently recalled example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "exceptionally obscure"
+      }
+    },
+    "music-woodwind": {
+      "Flute": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Clarinet": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Oboe": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Bassoon": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Piccolo": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "English horn": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Bass clarinet": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Contrabassoon": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Alto flute": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "E-flat clarinet": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Soprano saxophone": {
+        "points": 100,
+        "reason": "Selected as this pool’s editorial deep cut because its name is a comparatively specialist or less frequently recalled example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "exceptionally obscure"
+      }
+    },
+    "myth-olympian": {
+      "Zeus": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Hera": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Athena": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Apollo": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Poseidon": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Aphrodite": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Ares": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Artemis": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Demeter": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Hermes": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Hephaestus": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Hestia": {
+        "points": 100,
+        "reason": "Selected as this pool’s editorial deep cut because its name is a comparatively specialist or less frequently recalled example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "exceptionally obscure"
+      },
+      "Dionysus": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      }
+    },
+    "myth-norse-deity": {
+      "Odin": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Thor": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Loki": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Freya": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Frigg": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Tyr": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Baldr": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Heimdall": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Njord": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Freyr": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Hel": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Skadi": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Idun": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Bragi": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Sif": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Ullr": {
+        "points": 100,
+        "reason": "Selected as this pool’s editorial deep cut because its name is a comparatively specialist or less frequently recalled example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "exceptionally obscure"
+      }
+    },
+    "animal-penguin": {
+      "Emperor penguin": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "King penguin": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Adelie penguin": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "African penguin": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Chinstrap penguin": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Gentoo penguin": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Little penguin": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Macaroni penguin": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Royal penguin": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Fiordland penguin": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Yellow-eyed penguin": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Humboldt penguin": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Magellanic penguin": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Galapagos penguin": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Erect-crested penguin": {
+        "points": 100,
+        "reason": "Selected as this pool’s editorial deep cut because its name is a comparatively specialist or less frequently recalled example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "exceptionally obscure"
+      },
+      "Northern rockhopper penguin": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Southern rockhopper penguin": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Snares penguin": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      }
+    },
+    "animal-seal": {
+      "Harbor seal": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Gray seal": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Harp seal": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Leopard seal": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Weddell seal": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Ringed seal": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Bearded seal": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Hooded seal": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Ribbon seal": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Ross seal": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Spotted seal": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Baikal seal": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Caspian seal": {
+        "points": 100,
+        "reason": "Selected as this pool’s editorial deep cut because its name is a comparatively specialist or less frequently recalled example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "exceptionally obscure"
+      },
+      "Crabeater seal": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Northern elephant seal": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Southern elephant seal": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Hawaiian monk seal": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Mediterranean monk seal": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      }
+    },
+    "pop-pixar-film": {
+      "Toy Story": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Finding Nemo": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "The Incredibles": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Monsters, Inc.": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Up": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "WALL-E": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Inside Out": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Coco": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Ratatouille": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Brave": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Cars": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Soul": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Luca": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Turning Red": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Elemental": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Onward": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "The Good Dinosaur": {
+        "points": 100,
+        "reason": "Selected as this pool’s editorial deep cut because its name is a comparatively specialist or less frequently recalled example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "exceptionally obscure"
+      },
+      "A Bug’s Life": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Toy Story 2": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Toy Story 3": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Cars 2": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Monsters University": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Finding Dory": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Cars 3": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Incredibles 2": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Toy Story 4": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Lightyear": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Toy Story 5": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Hoppers": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Elio": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Inside Out 2": {
+        "points": 10,
+        "reason": "A widely recognized sequel among Pixar releases, assigned near the familiar end by editorial judgment; not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      }
+    },
+    "pop-ghibli-film": {
+      "My Neighbor Totoro": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Spirited Away": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Kiki’s Delivery Service": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Princess Mononoke": {
+        "points": 10,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Howl’s Moving Castle": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Ponyo": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Castle in the Sky": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "The Wind Rises": {
+        "points": 15,
+        "reason": "Placed near the familiar end because it is a widely taught, marketed, or commonly encountered example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Nausicaä of the Valley of the Wind": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Porco Rosso": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Whisper of the Heart": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "The Cat Returns": {
+        "points": 30,
+        "reason": "Placed in the accessible middle because it is recognizable but less likely to be the first answer recalled. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "When Marnie Was There": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "The Secret World of Arrietty": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "The Tale of the Princess Kaguya": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Only Yesterday": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Ocean Waves": {
+        "points": 100,
+        "reason": "Selected as this pool’s editorial deep cut because its name is a comparatively specialist or less frequently recalled example. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "exceptionally obscure"
+      },
+      "Grave of the Fireflies": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Pom Poko": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "My Neighbors the Yamadas": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Tales from Earthsea": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "From Up on Poppy Hill": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "The Boy and the Heron": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Earwig and the Witch": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "The Red Turtle": {
+        "points": 60,
+        "reason": "Placed lower because recognition is more dependent on subject exposure or attentive recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      }
+    },
+    "language-eu-official": {
+      "English": {
+        "points": 10,
+        "reason": "Widely used and encountered across media and education, so it sits near the familiar end. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "French": {
+        "points": 10,
+        "reason": "Widely used and encountered across media and education, so it sits near the familiar end. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "German": {
+        "points": 10,
+        "reason": "Widely used and encountered across media and education, so it sits near the familiar end. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Spanish": {
+        "points": 10,
+        "reason": "Widely used and encountered across media and education, so it sits near the familiar end. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Italian": {
+        "points": 10,
+        "reason": "Widely used and encountered across media and education, so it sits near the familiar end. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Dutch": {
+        "points": 10,
+        "reason": "Widely used and encountered across media and education, so it sits near the familiar end. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Portuguese": {
+        "points": 15,
+        "reason": "Commonly encountered in international settings but not every player’s first response. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Greek": {
+        "points": 15,
+        "reason": "Commonly encountered in international settings but not every player’s first response. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Polish": {
+        "points": 15,
+        "reason": "Commonly encountered in international settings but not every player’s first response. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Swedish": {
+        "points": 15,
+        "reason": "Commonly encountered in international settings but not every player’s first response. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Danish": {
+        "points": 15,
+        "reason": "Commonly encountered in international settings but not every player’s first response. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Romanian": {
+        "points": 15,
+        "reason": "Commonly encountered in international settings but not every player’s first response. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Finnish": {
+        "points": 30,
+        "reason": "Less frequently encountered outside multilingual or regional exposure. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Czech": {
+        "points": 30,
+        "reason": "Less frequently encountered outside multilingual or regional exposure. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Hungarian": {
+        "points": 30,
+        "reason": "Less frequently encountered outside multilingual or regional exposure. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Slovak": {
+        "points": 30,
+        "reason": "Less frequently encountered outside multilingual or regional exposure. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Croatian": {
+        "points": 30,
+        "reason": "Less frequently encountered outside multilingual or regional exposure. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Bulgarian": {
+        "points": 30,
+        "reason": "Less frequently encountered outside multilingual or regional exposure. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Lithuanian": {
+        "points": 30,
+        "reason": "Less frequently encountered outside multilingual or regional exposure. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Latvian": {
+        "points": 60,
+        "reason": "Less commonly recognized by players without regional familiarity. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Estonian": {
+        "points": 60,
+        "reason": "Less commonly recognized by players without regional familiarity. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Slovenian": {
+        "points": 60,
+        "reason": "Less commonly recognized by players without regional familiarity. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Irish": {
+        "points": 60,
+        "reason": "Less commonly recognized by players without regional familiarity. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Maltese": {
+        "points": 100,
+        "reason": "Chosen as the pool’s editorial deep cut because it is the least commonly encountered official EU language. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "exceptionally obscure"
+      }
+    },
+    "chem-scientist-eponym": {
+      "Einsteinium": {
+        "points": 10,
+        "reason": "The namesake is a widely recognized scientist, making this relatively accessible. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Curium": {
+        "points": 10,
+        "reason": "The namesake is a widely recognized scientist, making this relatively accessible. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very familiar"
+      },
+      "Nobelium": {
+        "points": 15,
+        "reason": "The element and scientist are commonly encountered in science history. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Fermium": {
+        "points": 15,
+        "reason": "The element and scientist are commonly encountered in science history. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "familiar"
+      },
+      "Mendelevium": {
+        "points": 30,
+        "reason": "Recognition depends more on prior chemistry or science-history exposure. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Rutherfordium": {
+        "points": 30,
+        "reason": "Recognition depends more on prior chemistry or science-history exposure. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Lawrencium": {
+        "points": 30,
+        "reason": "Recognition depends more on prior chemistry or science-history exposure. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "uncommon"
+      },
+      "Seaborgium": {
+        "points": 60,
+        "reason": "This is a less familiar eponym mostly recognized by chemistry enthusiasts. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Bohrium": {
+        "points": 60,
+        "reason": "This is a less familiar eponym mostly recognized by chemistry enthusiasts. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Meitnerium": {
+        "points": 60,
+        "reason": "This is a less familiar eponym mostly recognized by chemistry enthusiasts. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Roentgenium": {
+        "points": 60,
+        "reason": "This is a less familiar eponym mostly recognized by chemistry enthusiasts. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "obscure"
+      },
+      "Copernicium": {
+        "points": 85,
+        "reason": "The element is rarely encountered outside specialist chemistry contexts. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "very obscure"
+      },
+      "Oganesson": {
+        "points": 100,
+        "reason": "Selected as the editorial deep cut because both the element and namesake are unusually specialist recall. This is an editorial familiarity estimate, not measured player-submission frequency.",
+        "familiarityEstimate": "exceptionally obscure"
+      }
+    }
+  }
+}
